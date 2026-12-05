@@ -1,0 +1,67 @@
+.ftc-gallery-page { min-height: 100vh; overflow-x: clip; background: #e8f6ff; color: #08265e; }
+.ftc-gallery-main { position: relative; isolation: isolate; min-height: 100vh; padding-bottom: 128px; background: linear-gradient(180deg,#a9e3fc 0,#eaf7ff 340px,#edf8ff 75%,#c9edff 100%); }
+.ftc-gallery-backdrop { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.ftc-gallery-clouds-top { position: absolute; top: 0; left: 0; width: 100%; height: 240px; }
+.ftc-gallery-clouds-bottom { position: absolute; right: 0; bottom: 0; left: 0; width: 100%; height: 112px; }
+.ftc-gallery-dots { position: absolute; width: 32px; height: 64px; background: radial-gradient(circle,#8ad6f2 2px,transparent 2.5px); background-size: 12px 12px; }
+.ftc-gallery-dots-a { top: 350px; left: 12px; }
+.ftc-gallery-dots-b { top: 580px; right: 12px; }
+.ftc-gallery-dots-c { top: 72%; left: 12px; }
+.ftc-gallery-page-hero { position: relative; left: 50%; display: flex; width: 100vw; min-height: 220px; align-items: center; justify-content: center; margin-bottom: 20px; padding: 24px 20px; overflow: visible; background: #e9f6ff; transform: translateX(-50%); }
+.ftc-gallery-page-hero::after { position: absolute; z-index: 0; right: 0; bottom: -28px; left: 0; height: 64px; background: linear-gradient(to bottom, transparent, rgb(255 255 255 / 78%) 62%, #fff); filter: blur(8px); content: ''; pointer-events: none; }
+.ftc-gallery-hero-art { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: linear-gradient(110deg,#fffbe9,#eef9ff 45%,#b8e7fc); }
+.ftc-gallery-hero-art img { position: absolute; top: 0; bottom: 0; width: 100%; max-width: none; height: 100%; object-fit: fill; }
+.ftc-gallery-hero-art img:first-child { left: 0; mask-image: linear-gradient(to right,transparent 30%,#000 40%,#000 60%,transparent 70%); }
+.ftc-gallery-hero-art img:nth-child(2) { left: 0; width: auto; mask-image: linear-gradient(to right,#000 27%,transparent 44%); }
+.ftc-gallery-hero-art img:nth-child(3) { right: 0; width: auto; mask-image: linear-gradient(to left,#000 27%,transparent 44%); }
+.ftc-gallery-hero-content { position: relative; z-index: 1; display: flex; width: 100%; max-width: 720px; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.ftc-gallery-clevio-logo { display: block; width: 118px; max-width: 44%; height: auto; }
+.ftc-gallery-hero-content h1 { margin: 0; color: #153b91; font: 600 clamp(28px,4vw,52px)/1.1 Fredoka,sans-serif; transform: translateY(18px); }
+.ftc-gallery-wordmark { display: block; width: 500px; max-width: 92%; height: auto; margin-top: -2px; }
+.ftc-gallery-grid-section { position: relative; width: calc(100% - 40px); max-width: 960px; margin: 0 auto; }
+.ftc-gallery-grid-section::before { position: absolute; z-index: 0; top: -32px; right: 0; left: 0; height: 64px; background: linear-gradient(to bottom, #fff 0%, rgb(255 255 255 / 82%) 42%, transparent 100%); filter: blur(8px); content: ''; pointer-events: none; }
+.ftc-gallery-masonry { position: relative; z-index: 1; columns: 2; column-gap: 16px; }
+.ftc-gallery-item { position: relative; display: block; margin: 0 0 16px; break-inside: avoid; overflow: hidden; border: 2px solid #fff; border-radius: 16px; background: #fff; box-shadow: 0 3px 8px #389ad51f; }
+.ftc-gallery-item img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.ftc-gallery-item:hover img,.ftc-gallery-item:focus-within img { transform: scale(1.035); }
+.ftc-gallery-item button { position: absolute; inset: 0; z-index: 3; width: 100%; min-height: 44px; border: 0; border-radius: inherit; background: transparent; cursor: zoom-in; }
+.ftc-gallery-item button:focus-visible { outline: 4px solid #1d4ed8; outline-offset: -4px; }
+.ftc-gallery-item figcaption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ftc-gallery-floating-home { position: fixed; right: max(22px,env(safe-area-inset-right)); bottom: max(22px,env(safe-area-inset-bottom)); z-index: 55; display: grid; width: 56px; height: 56px; place-items: center; border-radius: 50%; background: #79cf00; color: #fff; box-shadow: 0 5px 14px #366d362e; transition: transform .22s ease,background .22s ease; }
+.ftc-gallery-floating-home:hover { background: #62b900; transform: translateY(-3px); }
+.ftc-gallery-floating-home:focus-visible { outline: 3px solid #153b91; outline-offset: 4px; }
+.ftc-gallery-floating-home svg { width: 25px; height: 25px; }
+.ftc-gallery-floating-top { position: fixed; right: calc(max(22px,env(safe-area-inset-right)) + 68px); bottom: max(22px,env(safe-area-inset-bottom)); z-index: 55; display: grid; width: 56px; height: 56px; min-height: 56px; place-items: center; padding: 0; border: 1px solid #d0ddec; border-radius: 50%; background: #fff; color: #153b91; box-shadow: 0 5px 14px #366d362e; font: 500 14px Fredoka,sans-serif; cursor: pointer; }
+.ftc-gallery-floating-top[hidden] { display: none; }
+.ftc-gallery-floating-top > span { font-size: 28px; line-height: 1; }
+.ftc-gallery-floating-top:focus-visible { outline: 3px solid #153b91; outline-offset: 4px; }
+.ftc-gallery-lightbox { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgb(2 10 25 / 85%); opacity: 0; transition: opacity .15s ease; }
+.ftc-gallery-lightbox.is-visible { opacity: 1; }
+.ftc-gallery-lightbox[hidden] { display: none; }
+.ftc-gallery-lightbox-inner { display: flex; width: 100%; max-width: 1024px; max-height: 100%; flex-direction: column; align-items: center; gap: 12px; pointer-events: none; }
+.ftc-gallery-lightbox h2 { color: #fff; font-size: 18px; font-weight: 700; text-align: center; }
+.ftc-gallery-lightbox-frame { width: 100%; max-height: 78dvh; overflow: hidden; border-radius: 16px; pointer-events: auto; }
+.ftc-gallery-lightbox-frame img { display: block; max-width: 100%; max-height: 78dvh; margin: 0 auto; object-fit: contain; }
+.ftc-gallery-lightbox-close { position: absolute; top: 16px; right: 16px; display: grid; min-width: 44px; min-height: 44px; place-items: center; border: 0; border-radius: 999px; background: #fff; color: #0f172a; font-size: 28px; line-height: 1; box-shadow: 0 4px 18px #0003; cursor: pointer; }
+.ftc-gallery-lightbox-close:focus-visible { outline: 3px solid #67e8f9; outline-offset: 2px; }
+@media (min-width: 768px) {
+    .ftc-gallery-clouds-top { height: 300px; }
+    .ftc-gallery-clouds-bottom { height: 160px; }
+    .ftc-gallery-page-hero { min-height: 280px; padding-block: 28px; }
+    .ftc-gallery-clevio-logo { width: 138px; }
+    .ftc-gallery-grid-section { width: calc(100% - 112px); }
+    .ftc-gallery-masonry { columns: 3; column-gap: 24px; }
+    .ftc-gallery-item { margin-bottom: 24px; }
+    .ftc-gallery-lightbox { padding: 32px; }
+}
+@media (min-width: 1024px) {
+    .ftc-gallery-page-hero { min-height: 320px; }
+    .ftc-gallery-masonry { columns: 4; }
+}
+@media (max-width: 560px) {
+    .ftc-gallery-floating-top { right: 86px; width: 56px; height: 56px; padding: 0; font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .ftc-gallery-item img,.ftc-gallery-floating-home { transition: none; }
+    .ftc-gallery-lightbox { transition: none; }
+}

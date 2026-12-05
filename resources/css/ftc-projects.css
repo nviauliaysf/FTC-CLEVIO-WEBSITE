@@ -1,0 +1,49 @@
+.ftc-projects-page { min-height: 100vh; overflow-x: clip; background: #f6f9ff; color: #08265e; }
+.ftc-projects-page-hero { position: relative; left: 50%; display: flex; width: 100vw; min-height: 220px; align-items: center; justify-content: center; padding: 24px 20px; overflow: visible; border-bottom: 2px solid #b9cae7; transform: translateX(-50%); }
+.ftc-projects-page-hero::after { position: absolute; z-index: 0; right: 0; bottom: -28px; left: 0; height: 64px; background: linear-gradient(to bottom, transparent, rgb(255 255 255 / 78%) 62%, #fff); filter: blur(8px); content: ''; pointer-events: none; }
+.ftc-projects-hero-art { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: linear-gradient(110deg,#fffbe9,#eef9ff 45%,#b8e7fc); }
+.ftc-projects-hero-art img { position: absolute; top: 0; bottom: 0; display: block; width: 100%; max-width: none; height: 100%; object-fit: fill; }
+.ftc-projects-hero-art img:first-child { left: 0; mask-image: linear-gradient(to right,transparent 30%,#000 40%,#000 60%,transparent 70%); -webkit-mask-image: linear-gradient(to right,transparent 30%,#000 40%,#000 60%,transparent 70%); }
+.ftc-projects-hero-art img:nth-child(2) { left: 0; width: auto; mask-image: linear-gradient(to right,#000 27%,transparent 44%); -webkit-mask-image: linear-gradient(to right,#000 27%,transparent 44%); }
+.ftc-projects-hero-art img:nth-child(3) { right: 0; width: auto; mask-image: linear-gradient(to left,#000 27%,transparent 44%); -webkit-mask-image: linear-gradient(to left,#000 27%,transparent 44%); }
+.ftc-projects-hero-content { position: relative; z-index: 1; display: flex; width: 100%; max-width: 720px; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.ftc-projects-clevio-logo { display: block; width: 138px; max-width: 44%; height: auto; }
+.ftc-projects-hero-content h1 { margin: 0; color: #153b91; font: 600 clamp(28px,4vw,52px)/1.1 Fredoka,sans-serif; }
+.ftc-projects-wordmark { display: block; width: 500px; max-width: 92%; height: auto; margin-top: -2px; transform: translateY(-14px); }
+.ftc-all-projects { min-height: 100vh; padding: 0 0 clamp(128px,12vw,160px); background: linear-gradient(#f6f9ff,#fff7df); }
+.ftc-projects-container { width: calc(100% - 40px); max-width: 1120px; margin: 0 auto; }
+.ftc-school-nav-origin { height: 0; pointer-events: none; }
+.ftc-school-nav { position: sticky; z-index: 46; top: 20px; display: flex; flex-wrap: nowrap; justify-content: center; gap: 10px; width: 100%; margin: calc(var(--school-nav-height,72px) / -2) auto 32px; padding: 12px; overflow-x: auto; overflow-y: hidden; border: 2px solid #d8e3f3; border-radius: 20px; background: rgb(255 255 255 / 90%); box-shadow: 0 8px 24px rgb(3 35 109 / 10%); backdrop-filter: blur(12px); scrollbar-width: thin; transition: transform .38s cubic-bezier(.22,1,.36,1),opacity .38s cubic-bezier(.22,1,.36,1); will-change: transform; }
+.ftc-school-nav.direction-hidden { transform: translateY(calc(-100% - 110px)); opacity: 0; pointer-events: none; }
+.ftc-school-nav button { flex: 0 0 auto; min-width: max-content; min-height: 44px; padding: 10px 17px; border: 2px solid #e0e7fa; border-radius: 30px; color: #073b96; background: linear-gradient(#f5f8ff,#e1d8ff); box-shadow: 0 7px 14px rgb(22 55 133 / 18%); font: 500 14px Fredoka,sans-serif; white-space: nowrap; cursor: pointer; transition: background .2s ease,box-shadow .2s ease,transform .3s; }
+.ftc-school-nav button[aria-selected='true'] { transform: translateY(-2px); border-color: #e5f7bf; background: #ceef85; box-shadow: 0 6px 12px rgb(45 50 60 / 16%),inset 0 2px 0 rgb(255 255 255 / 40%); }
+.ftc-school-nav button:hover { transform: none; background: #e0efcf; }
+.ftc-school-nav button[aria-selected='true']:hover { transform: translateY(-2px); background: #ceef85; }
+.ftc-school-nav button:focus-visible { outline: 3px solid #153b91; outline-offset: 3px; }
+.ftc-filtered-projects { display: grid; grid-template-columns: repeat(1,minmax(0,1fr)); align-items: stretch; justify-items: stretch; gap: 28px; width: 100%; margin: 0 auto; }
+.ftc-project-card { position: relative; display: grid; grid-template-columns: minmax(0,1fr); grid-template-rows: 136px minmax(0,1fr); align-items: stretch; width: 100%; height: 100%; min-width: 0; min-height: 230px; overflow: hidden; border: 3px solid white; border-radius: 32px; color: #08265e; background: linear-gradient(155deg,#fff 15%,#f7f7ff 65%,#e9edff); box-shadow: none; transition: transform .3s; }
+.ftc-project-card:hover { transform: translateY(-7px); }
+.ftc-projects-page .ftc-project-card:hover { transform: none; }
+.ftc-project-card.lime { --project-accent: #b8f41f; }.ftc-project-card.yellow { --project-accent: #ffc400; }.ftc-project-card.cyan { --project-accent: #15bced; }.ftc-project-card.purple { --project-accent: #9c7af2; }
+.ftc-project-card-link { position: absolute; inset: 0; z-index: 10; border-radius: inherit; }
+.ftc-project-card-link:hover { background: rgb(29 78 216 / 5%); }.ftc-project-card-link:focus-visible { outline: 4px solid #1d4ed8; outline-offset: 4px; }
+.ftc-project-image { position: relative; height: 136px; min-height: 136px; overflow: hidden; background: white; }
+.ftc-project-image::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg,transparent 45%,rgb(3 35 109 / 72%)); pointer-events: none; }
+.ftc-project-image img { display: block; width: 100%; height: 100%; object-fit: contain; padding: 46px 12px 64px; transition: transform .5s; }
+.ftc-project-image img.ftc-project-thumbnail { padding: 0; object-fit: cover; object-position: center; }
+.ftc-project-card:hover .ftc-project-image img { transform: scale(1.07); }
+.ftc-project-category { position: absolute; z-index: 2; bottom: 15px; left: 14px; display: inline-flex; align-items: center; justify-content: center; max-width: calc(100% - 28px); min-height: 32px; padding: 7px 13px; border: 1px solid #e0e7fa; border-radius: 24px; color: #073b96; background: linear-gradient(155deg,#fff 15%,#f7f7ff 65%,#e9edff); box-shadow: none; font: 900 12px/1.35 Nunito,sans-serif; text-align: center; white-space: normal; overflow-wrap: anywhere; }
+.ftc-project-content { position: relative; display: flex; min-width: 0; height: 100%; flex-direction: column; padding: 12px 16px; }
+.ftc-project-content::after { content: ''; position: absolute; top: -30px; right: -30px; width: 68px; height: 68px; border-radius: 50%; background: var(--project-accent); opacity: .35; }
+.ftc-project-content h3 { position: relative; z-index: 1; min-height: 0; margin: 0 0 4px; color: #073b96; font: 500 18px/1.2 Fredoka,sans-serif; }
+.ftc-project-creator { display: block; min-height: 0; margin: 4px 0; color: #4d6184; font: 900 14px/1.35 Nunito,sans-serif; letter-spacing: .08em; }
+.ftc-project-creator + .ftc-project-creator { margin-top: 2px; }
+.ftc-project-content p { flex: 1; margin: 20px 0 0; color: #566f94; font: 14px/1.625 Nunito,sans-serif; }
+.ftc-projects-floating-home { position: fixed; right: max(22px,env(safe-area-inset-right)); bottom: max(22px,env(safe-area-inset-bottom)); z-index: 55; display: grid; width: 56px; height: 56px; place-items: center; border-radius: 50%; color: #fff; background: #79cf00; box-shadow: 0 5px 14px rgb(54 109 54 / 18%); transition: transform .22s,background .22s; }
+.ftc-projects-floating-home:hover { transform: translateY(-3px); background: #62b900; }.ftc-projects-floating-home:focus-visible { outline: 3px solid #153b91; outline-offset: 4px; }.ftc-projects-floating-home svg { width: 25px; height: 25px; }
+.ftc-projects-floating-top { position: fixed; right: calc(max(22px,env(safe-area-inset-right)) + 68px); bottom: max(22px,env(safe-area-inset-bottom)); z-index: 55; display: grid; width: 56px; height: 56px; min-height: 56px; place-items: center; padding: 0; border: 1px solid #d0ddec; border-radius: 50%; color: #073b96; background: #fff; box-shadow: 0 5px 14px rgb(54 109 54 / 18%); font: 500 14px Fredoka,sans-serif; cursor: pointer; }.ftc-projects-floating-top[hidden] { display: none; }.ftc-projects-floating-top > span { font-size: 28px; line-height: 1; }.ftc-projects-floating-top:focus-visible { outline: 3px solid #153b91; outline-offset: 4px; }
+@media (min-width:700px) { .ftc-projects-page-hero { min-height: 280px; padding-block: 28px; }.ftc-projects-clevio-logo { width: 138px; }.ftc-projects-container { width: calc(100% - 144px); }.ftc-filtered-projects { grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 26px; row-gap: 28px; } }
+@media (min-width:1024px) { .ftc-projects-page-hero { min-height: 320px; }.ftc-filtered-projects { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media (max-width:800px) { .ftc-school-nav { top: 16px; max-height: none; margin-top: -30px; margin-bottom: 36px; justify-content: flex-start; overflow-x: auto; overflow-y: hidden; }.ftc-school-nav button { flex: 0 0 auto; padding: 8px 12px; }.ftc-projects-floating-top { right: 86px; width: 56px; height: 56px; padding: 0; font-size: 12px; } }
+@media (max-width:560px) { .ftc-filtered-projects { grid-template-columns: 1fr; }.ftc-project-card { grid-template-columns: minmax(0,1fr); grid-template-rows: 136px minmax(0,1fr); }.ftc-project-image { height: 136px; min-height: 136px; }.ftc-project-content { padding: 12px 16px; } }
+@media (prefers-reduced-motion:reduce) { .ftc-school-nav button,.ftc-project-card,.ftc-project-image img,.ftc-projects-floating-home { transition: none; }.ftc-project-card:hover { transform: none; } }
