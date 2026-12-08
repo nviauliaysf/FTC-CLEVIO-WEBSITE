@@ -14,14 +14,14 @@
     <main>
         <section class="ftc-projects-page-hero" aria-labelledby="projects-title">
             <div class="ftc-projects-hero-art" aria-hidden="true">
-                <img src="{{ asset('subpage-hero-bg.jpg') }}" alt="">
-                <img src="{{ asset('subpage-hero-bg.jpg') }}" alt="">
-                <img src="{{ asset('subpage-hero-bg.jpg') }}" alt="">
+                <img src="{{ asset('subpage-hero-bg.webp') }}" alt="">
+                <img src="{{ asset('subpage-hero-bg.webp') }}" alt="">
+                <img src="{{ asset('subpage-hero-bg.webp') }}" alt="">
             </div>
             <div class="ftc-projects-hero-content">
-                <img src="{{ asset('clevio-logo-upload.png') }}" alt="Clevio Innovator Camp" class="ftc-projects-clevio-logo">
+                <img src="{{ asset('clevio-logo-upload.webp') }}" alt="Clevio Innovator Camp" class="ftc-projects-clevio-logo">
                 <h1 id="projects-title">Karya Kreatif</h1>
-                <img src="{{ asset('ftc-2026-tema.png') }}" alt="Festival Technopreneur Clevio 2026 — Tema Integritas" class="ftc-projects-wordmark">
+                <img src="{{ asset('ftc-2026-tema.webp') }}" alt="Festival Technopreneur Clevio 2026 — Tema Integritas" class="ftc-projects-wordmark">
                 <p class="sr-only">Jelajahi 66 karya peserta berdasarkan delapan kelompok sekolah.</p>
             </div>
         </section>
@@ -43,7 +43,7 @@
                             $color = $colors[$index % 4];
                             $projectId = 'school-'.($project['filter'] + 1).'-project-'.$project['number'];
                             $thumbnailClass = $project['thumbnail'] ? 'ftc-project-thumbnail' : '';
-                            $thumbnailSource = $project['thumbnail'] ? asset($project['thumbnail']) : asset('ftc-shared-image.jpg');
+                            $thumbnailSource = asset($project['thumbnail'] ?? 'ftc-shared-image.webp');
                         @endphp
                         <article class="ftc-project-card {{ $color }}" data-school="{{ $project['filter'] }}" data-project-card @if($selectedSchool !== 'all' && (string) $project['filter'] !== $selectedSchool) hidden @endif>
                             <a class="ftc-project-card-link" href="{{ url('/projects/'.$projectId) }}">

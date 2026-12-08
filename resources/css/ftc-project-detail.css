@@ -1,5 +1,5 @@
 .ftc-detail-page { position: relative; min-height: 100vh; overflow-x: hidden; isolation: isolate; color: #173184; background: #e5f5ff; font-family: Nunito,sans-serif; }
-.ftc-detail-background { position: absolute; z-index: -1; inset: 0; min-height: 100%; background: url('/karya-background-aligned.png') top center/100% auto repeat-y; pointer-events: none; }
+.ftc-detail-background { position: absolute; z-index: -1; inset: 0; min-height: 100%; background: url('/karya-background-aligned.webp') top center/100% auto repeat-y; pointer-events: none; }
 .ftc-detail-main { position: relative; width: calc(100% - 32px); max-width: 960px; margin: 0 auto; padding: 32px 0 112px; }
 .ftc-detail-kicker { margin-bottom: 8px; color: #475569; font-size: 14px; font-weight: 800; line-height: 1.625; }
 .ftc-detail-main h1 { margin: 0; color: #1c2d8c; font: 600 clamp(28px,3vw,36px)/1.1 Fredoka,sans-serif; letter-spacing: -.025em; }

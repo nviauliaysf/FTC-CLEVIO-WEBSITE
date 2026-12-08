@@ -311,7 +311,7 @@
     .ftc-home .section-action .button { min-height: 38px; padding: 8px 14px; font-size: clamp(11px,3.2vw,14px); }
     .ftc-home .projects { padding-top: 4px; }
     .ftc-home .projects-heading { position: relative; z-index: 50; display: block; width: 44%; height: clamp(56px,14vw,60px); margin: 0 0 8px 16px; opacity: 1 !important; visibility: visible !important; transform: translateY(18px) !important; }
-    .ftc-home .projects-heading::before { display: block; width: 100%; height: 100%; background: url('/konten-karya-brand.png') 12% 15.5% / 320% auto no-repeat; content: ''; }
+    .ftc-home .projects-heading::before { display: block; width: 100%; height: 100%; background: url('/konten-karya-brand.webp') 12% 15.5% / 320% auto no-repeat; content: ''; }
     .ftc-home .projects-heading h2.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); clip-path: inset(50%); white-space: nowrap; }
     .ftc-karya-board { display: grid; width: calc(100% - 32px); aspect-ratio: 1 / 1.18; grid-template-columns: repeat(2,minmax(0,1fr)); grid-template-rows: repeat(2,minmax(0,1fr)); gap: 14px; padding: 24% 0 8px; box-sizing: border-box; transform: translateY(-65px); }
     .ftc-karya-content { position: absolute; inset: 0; width: 100%; height: 100%; }

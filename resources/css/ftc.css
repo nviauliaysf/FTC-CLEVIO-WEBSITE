@@ -3228,7 +3228,7 @@ footer[id] {
   overflow: hidden;
   padding: 90px 0;
   color: var(--blue);
-  background: url("/subpage-hero-bg.jpg") center / cover no-repeat;
+  background: url("/subpage-hero-bg.webp") center / cover no-repeat;
 }
 .inner-page-hero .container {
   z-index: 2;
@@ -3488,7 +3488,7 @@ footer[id] {
 .inner-page-hero {
   background:
     linear-gradient(120deg, #e5f8d65c, #d6eaff66 50%, #ddcbf377),
-    url("/subpage-hero-bg.jpg") center / cover no-repeat;
+    url("/subpage-hero-bg.webp") center / cover no-repeat;
   border-bottom: 2px solid #b9cae7;
 }
 .all-projects {
@@ -4254,7 +4254,7 @@ footer[id] {
   height: 100%;
 }
 .inner-page-hero {
-  background-image: url("/latar-ceria-teknologi-dan-permainan.png");
+  background-image: url("/latar-ceria-teknologi-dan-permainan.webp");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -5449,9 +5449,9 @@ footer[id] {
 /* Documentation Section 2 only: one top, extensible plain middle, one bottom. */
 .all-gallery.section {
   background-image:
-    url("/documentation-background-top.png"),
-    url("/documentation-background-bottom.png"),
-    url("/documentation-background-middle.png");
+    url("/documentation-background-top.webp"),
+    url("/documentation-background-bottom.webp"),
+    url("/documentation-background-middle.webp");
   background-position: center top, center bottom, center;
   background-size: 100% auto, 100% auto, 100% 100%;
   background-repeat: no-repeat;

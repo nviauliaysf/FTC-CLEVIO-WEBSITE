@@ -21,14 +21,14 @@
 
         <section class="ftc-gallery-page-hero" aria-labelledby="gallery-title">
             <div class="ftc-gallery-hero-art" aria-hidden="true">
-                <img src="{{ asset('documentation-hero-background.png') }}" alt="">
-                <img src="{{ asset('documentation-hero-background.png') }}" alt="">
-                <img src="{{ asset('documentation-hero-background.png') }}" alt="">
+                <img src="{{ asset('documentation-hero-background.webp') }}" alt="">
+                <img src="{{ asset('documentation-hero-background.webp') }}" alt="">
+                <img src="{{ asset('documentation-hero-background.webp') }}" alt="">
             </div>
             <div class="ftc-gallery-hero-content">
-                <img class="ftc-gallery-clevio-logo" src="{{ asset('clevio-logo-upload.png') }}" alt="Clevio Innovator Camp">
+                <img class="ftc-gallery-clevio-logo" src="{{ asset('clevio-logo-upload.webp') }}" alt="Clevio Innovator Camp">
                 <h1 id="gallery-title">Dokumentasi</h1>
-                <img class="ftc-gallery-wordmark" src="{{ asset('ftc-2026.png') }}" alt="Festival Technopreneur Clevio 2026">
+                <img class="ftc-gallery-wordmark" src="{{ asset('ftc-2026.webp') }}" alt="Festival Technopreneur Clevio 2026">
             </div>
         </section>
 
@@ -36,13 +36,14 @@
             <div class="ftc-gallery-masonry">
                 @for($i = 1; $i <= 20; $i++)
                     @php
-                        $galleryImage = $i < 10 ? 'ftc-shared-image.jpg' : 'documentation/documentation-'.str_pad($i, 2, '0', STR_PAD_LEFT).'.jpg';
+                        $galleryImage = $i < 10 ? 'ftc-shared-image.webp' : 'documentation/documentation-'.str_pad($i, 2, '0', STR_PAD_LEFT).'.jpg';
+                        $galleryLightboxImage = $galleryImage;
                         $galleryRatio = ['.94', '1.38', '.76', '1.14', '.65', '1.08', '.82'][($i - 1) % 7];
                         $galleryLabel = 'Dokumentasi '.str_pad($i, 2, '0', STR_PAD_LEFT);
                     @endphp
                     <figure class="ftc-gallery-item" style="aspect-ratio: {{ $galleryRatio }};">
                         <img src="{{ asset($galleryImage) }}" alt="Ilustrasi We Are Clevio untuk {{ $galleryLabel }}">
-                        <button type="button" data-gallery-photo="{{ asset($galleryImage) }}" data-gallery-label="{{ $galleryLabel }}" aria-label="Buka foto {{ $galleryLabel }}"></button>
+                        <button type="button" data-gallery-photo="{{ asset($galleryLightboxImage) }}" data-gallery-label="{{ $galleryLabel }}" aria-label="Buka foto {{ $galleryLabel }}"></button>
                         <figcaption>{{ $galleryLabel }}</figcaption>
                     </figure>
                 @endfor

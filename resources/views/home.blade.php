@@ -20,7 +20,7 @@
     <header class="nav-wrap smart-nav" data-smart-nav>
         <nav class="navbar" aria-label="Navigasi utama">
             <a class="logo logo-empty" href="#top" aria-label="FTC Clevio home">
-                <img src="{{ asset('clevio-logo.png') }}" alt="Clevio Innovator Camp">
+                <img src="{{ asset('clevio-logo.webp') }}" alt="Clevio Innovator Camp">
             </a>
             <div class="nav-links" data-nav-links>
                 <a href="#tentang">Tentang</a>
@@ -40,11 +40,11 @@
         <section class="hero hero-wide ftc-home-hero" aria-label="Festival Technopreneur Clevio 2026">
             <div class="hero-poster-frame">
                 <div class="hero-poster-canvas">
-                    <img class="hero-poster-original" src="{{ asset('home-hero-integrity-lowered.png') }}" alt="Festival Technopreneur Clevio — Tema Integritas">
+                    <img class="hero-poster-original" src="{{ asset('home-hero-integrity-lowered.webp') }}" alt="Festival Technopreneur Clevio — Tema Integritas">
                     <div class="container hero-poster-actions">
                         <div class="hero-actions">
                             <a class="ftc-poster-cta" href="#karya" data-scroll-target="#karya" aria-label="Jelajahi Karya">
-                                <span class="ftc-poster-cta-clip"><img src="{{ asset('jelajahi-karya-button.png') }}" alt="Jelajahi Karya"></span>
+                                <span class="ftc-poster-cta-clip"><img src="{{ asset('jelajahi-karya-button.webp') }}" alt="Jelajahi Karya"></span>
                             </a>
                         </div>
                     </div>
@@ -58,24 +58,24 @@
                 <div class="ftc-partner-track" data-partner-track>
                     <div class="ftc-partner-copy">
                     @foreach([
-                        ['highscope-uploaded.png', 'HighScope Indonesia'],
-                        ['kinderfield-uploaded.png', 'Kinderfield School'],
-                        ['klis-uploaded.png', 'Knowledge Link Intercultural School'],
-                        ['global-sevilla-uploaded.png', 'Global Sevilla School'],
-                        ['sekolah-murid-merdeka-uploaded.png', 'Sekolah Murid Merdeka'],
-                        ['al-azhar-syifa-budi-uploaded.png', 'Al-Azhar Syifa Budi Cibubur'],
+                        ['highscope-uploaded.webp', 'HighScope Indonesia'],
+                        ['kinderfield-uploaded.webp', 'Kinderfield School'],
+                        ['klis-uploaded.webp', 'Knowledge Link Intercultural School'],
+                        ['global-sevilla-uploaded.webp', 'Global Sevilla School'],
+                        ['sekolah-murid-merdeka-uploaded.webp', 'Sekolah Murid Merdeka'],
+                        ['al-azhar-syifa-budi-uploaded.webp', 'Al-Azhar Syifa Budi Cibubur'],
                     ] as [$logo, $name])
                         <div class="ftc-partner-slot"><img src="{{ asset('partners/'.$logo) }}" alt="Logo {{ $name }}"></div>
                     @endforeach
                     </div>
                     <div class="ftc-partner-copy" aria-hidden="true">
                     @foreach([
-                        ['highscope-uploaded.png', 'HighScope Indonesia'],
-                        ['kinderfield-uploaded.png', 'Kinderfield School'],
-                        ['klis-uploaded.png', 'Knowledge Link Intercultural School'],
-                        ['global-sevilla-uploaded.png', 'Global Sevilla School'],
-                        ['sekolah-murid-merdeka-uploaded.png', 'Sekolah Murid Merdeka'],
-                        ['al-azhar-syifa-budi-uploaded.png', 'Al-Azhar Syifa Budi Cibubur'],
+                        ['highscope-uploaded.webp', 'HighScope Indonesia'],
+                        ['kinderfield-uploaded.webp', 'Kinderfield School'],
+                        ['klis-uploaded.webp', 'Knowledge Link Intercultural School'],
+                        ['global-sevilla-uploaded.webp', 'Global Sevilla School'],
+                        ['sekolah-murid-merdeka-uploaded.webp', 'Sekolah Murid Merdeka'],
+                        ['al-azhar-syifa-budi-uploaded.webp', 'Al-Azhar Syifa Budi Cibubur'],
                     ] as [$logo, $name])
                         <div class="ftc-partner-slot"><img src="{{ asset('partners/'.$logo) }}" alt=""></div>
                     @endforeach
@@ -98,7 +98,7 @@
                 </svg>
                 <span class="ftc-about-dots ftc-about-dots-a"></span><span class="ftc-about-dots ftc-about-dots-b"></span><span class="ftc-about-dots ftc-about-dots-c"></span>
             </div>
-            <div class="ftc-about-code" aria-hidden="true"><img src="{{ asset('karya-code-bubble.png') }}" alt=""></div>
+            <div class="ftc-about-code" aria-hidden="true"><img src="{{ asset('karya-code-bubble.webp') }}" alt=""></div>
             <div class="about-content container">
                 <div class="about-copy">
                     <h2>Apa itu Festival<br>Technopreneur <em>Clevio?</em></h2>
@@ -107,13 +107,13 @@
                     <ul class="about-points">
                         <li><span class="about-point-icon about-point-icon-shield" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="m20 3 14 5v12c0 9-14 17-14 17S6 29 6 20V8Z" fill="#ffd21a" stroke="white" stroke-width="2"/><path d="m12 19 6 6 11-13" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/></svg></span><b>Integritas</b></li>
                         <li><span class="about-point-icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M13 27c0-6-5-7-5-15a12 12 0 0 1 24 0c0 8-5 9-5 15Z" fill="#ffd21a" stroke="white" stroke-width="2"/><path d="M15 29h10v6H15Z" fill="#0863e4"/><path d="m16 16 4 4 4-4m-4 4v9" fill="none" stroke="white" stroke-width="2"/></svg></span><b>Inovasi</b></li>
-                        <li><span class="about-point-icon" aria-hidden="true"><img src="{{ asset('karya-rocket.png') }}" alt=""></span><b>Kreativitas</b></li>
+                        <li><span class="about-point-icon" aria-hidden="true"><img src="{{ asset('karya-rocket.webp') }}" alt=""></span><b>Kreativitas</b></li>
                     </ul>
                     </div>
                 </div>
                 <div class="about-visual-wrap">
-                    <img src="{{ asset('about-photo-single-frame.png') }}" alt="Dua kreator muda Clevio belajar bersama menggunakan laptop">
-                    <img class="ftc-about-visual-rocket" src="{{ asset('karya-rocket.png') }}" alt="">
+                    <img src="{{ asset('about-photo-single-frame.webp') }}" alt="Dua kreator muda Clevio belajar bersama menggunakan laptop">
+                    <img class="ftc-about-visual-rocket" src="{{ asset('karya-rocket.webp') }}" alt="">
                 </div>
             </div>
             <div class="ftc-stat-panel" data-stats>
@@ -128,7 +128,7 @@
         </section>
 
         <section id="informasi" class="ftc-timeline-source" aria-label="Jadwal Kegiatan">
-            <div class="ftc-flow-background ftc-timeline-background" style="background-image:url('{{ asset('timeline-background-clean.png') }}')" aria-hidden="true"></div>
+            <div class="ftc-flow-background ftc-timeline-background" style="background-image:url('{{ asset('timeline-background-clean.webp') }}')" aria-hidden="true"></div>
             <div class="ftc-timeline-foreground">
                 <svg class="ftc-timeline-ribbon" data-timeline-ribbon viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true">
                     <defs><linearGradient id="timeline-ribbon-yellow"><stop stop-color="#a6df59"/><stop offset=".12" stop-color="#f3e62b"/><stop offset=".27" stop-color="#ffe629"/><stop offset=".4" stop-color="#b7df28"/><stop offset=".54" stop-color="#ffe62c"/><stop offset=".68" stop-color="#bedf28"/><stop offset=".82" stop-color="#ffe52a"/><stop offset="1" stop-color="#a6df59"/></linearGradient></defs>
@@ -137,10 +137,10 @@
                     <path class="ftc-timeline-ribbon-fill" d="m399 17 18-3-10 7Zm283-7 18-2-11 6Zm286 7 18-3-10 7Zm275-8 18-2-11 6Z" fill="#fffbd5"/>
                     <path class="ftc-timeline-ribbon-mobile" d="M72 26 C150 26 220 26 309 26 C400 26 450 2 543 2 C636 2 680 26 776 26 C870 26 915 2 1011 2 C1105 2 1150 26 1245 26 C1330 26 1390 26 1450 26" fill="none" stroke="url(#timeline-ribbon-yellow)" stroke-width=".7" stroke-linecap="round"/>
                 </svg>
-                <img class="ftc-timeline-title" src="{{ asset('timeline-title-layer.png') }}" alt="Jadwal Kegiatan: Explore & Discover; Seleksi Administrasi; Build & Improve; Promote & Present; Showcase & Celebrate.">
+                <img class="ftc-timeline-title" src="{{ asset('timeline-title-layer.webp') }}" alt="Jadwal Kegiatan: Explore & Discover; Seleksi Administrasi; Build & Improve; Promote & Present; Showcase & Celebrate.">
                 <div class="ftc-timeline-stages" aria-hidden="true">
                     @foreach([1,2,3,4,5] as $stage)
-                        <div data-timeline-card><img src="{{ asset('timeline-stage-'.$stage.'.png') }}" alt=""></div>
+                        <div data-timeline-card><img src="{{ asset('timeline-stage-'.$stage.'.webp') }}" alt=""></div>
                     @endforeach
                 </div>
                 <div class="ftc-timeline-depth-layer" aria-hidden="true">
@@ -150,14 +150,14 @@
                     <div class="ftc-timeline-depth-cube ftc-timeline-depth-cube-a" data-timeline-depth="1.2"></div>
                     <div class="ftc-timeline-depth-cube ftc-timeline-depth-cube-b" data-timeline-depth="0.5"></div>
                 </div>
-                <img class="ftc-timeline-laptop" src="{{ asset('karya-laptop.png') }}" alt="">
-                <img class="ftc-timeline-rocket" src="{{ asset('karya-rocket.png') }}" alt="">
-                <img class="ftc-timeline-code" src="{{ asset('karya-code-bubble.png') }}" alt="">
+                <img class="ftc-timeline-laptop" src="{{ asset('karya-laptop.webp') }}" alt="">
+                <img class="ftc-timeline-rocket" src="{{ asset('karya-rocket.webp') }}" alt="">
+                <img class="ftc-timeline-code" src="{{ asset('karya-code-bubble.webp') }}" alt="">
             </div>
         </section>
 
         <section id="galeri" class="gallery section" aria-label="Galeri dokumentasi Festival Technopreneur Clevio">
-            <div class="ftc-flow-background" style="background-image:url('{{ asset('bg-dokum.png') }}');background-color:#dff2ff;background-blend-mode:multiply" aria-hidden="true"></div>
+            <div class="ftc-flow-background" style="background-image:url('{{ asset('bg-dokum.webp') }}');background-color:#dff2ff;background-blend-mode:multiply" aria-hidden="true"></div>
             <div class="container">
                 <div class="gallery-top">
                     <div class="ftc-gallery-camera" aria-hidden="true"><svg viewBox="0 0 120 100"><defs><linearGradient id="gallery-camera" x2=".5" y2="1"><stop stop-color="#8c89ff"/><stop offset="1" stop-color="#1330c7"/></linearGradient></defs><path d="m10 30 15-4 4-12 27-4 12 12 31-3 10 61-89 12Z" fill="url(#gallery-camera)" stroke="white" stroke-width="5" stroke-linejoin="round"/><circle cx="57" cy="52" r="23" fill="#0b269f" stroke="#c0e5ff" stroke-width="5"/><circle cx="57" cy="52" r="14" fill="#197beb" stroke="#667dff" stroke-width="4"/><rect x="77" y="39" width="37" height="36" rx="7" fill="#b9e5ff" stroke="white" stroke-width="5"/><path d="m80 69 12-17 10 10 7-5v14Z" fill="#a5d81b"/><circle cx="102" cy="48" r="5" fill="#ffda1b"/><path d="m91 18 4-12m8 16 9-8" stroke="#ffdb21" stroke-width="6" stroke-linecap="round"/></svg></div>
@@ -169,50 +169,50 @@
                 </div>
                 <div class="gallery-grid">
                     @for($i = 1; $i <= 7; $i++)
-                        <figure class="gallery-item"><img src="{{ asset('ftc-shared-image.jpg') }}" alt="Dokumentasi FTC {{ $i }}"><button type="button" aria-label="Buka foto Dokumentasi {{ $i }}" data-lightbox-src="{{ asset('ftc-shared-image.jpg') }}"></button></figure>
+                        <figure class="gallery-item"><img src="{{ asset('ftc-shared-image.webp') }}" alt="Dokumentasi FTC {{ $i }}"><button type="button" aria-label="Buka foto Dokumentasi {{ $i }}" data-lightbox-src="{{ asset('ftc-shared-image.webp') }}"></button></figure>
                     @endfor
                     <div class="gallery-sticker">Sampai jumpa<br>di FTC!</div>
-                    <img class="ftc-gallery-rocket" src="{{ asset('karya-rocket.png') }}" alt="">
-                    <img class="ftc-gallery-code" src="{{ asset('karya-code-bubble.png') }}" alt="">
+                    <img class="ftc-gallery-rocket" src="{{ asset('karya-rocket.webp') }}" alt="">
+                    <img class="ftc-gallery-code" src="{{ asset('karya-code-bubble.webp') }}" alt="">
                     <svg class="ftc-gallery-cubes" viewBox="0 0 120 100" aria-hidden="true"><defs><linearGradient id="gallery-cubes" x2=".5" y2="1"><stop stop-color="#c9f51c"/><stop offset="1" stop-color="#65bc14"/></linearGradient></defs><g stroke="white" stroke-width="3" stroke-linejoin="round"><path d="m40 18 23-12 26 13-24 15Z" fill="#9ee20c"/><path d="m40 18 25 16v29L40 47Z" fill="#9ee20c"/><path d="m65 34 24-15v29L65 63Z" fill="#9ee20c"/><path d="m6 60 23-12 26 13-24 15Z" fill="#a8e422"/><path d="m6 60 25 16v29L6 89Z" fill="#a8e422"/><path d="m31 76 24-15v29L31 105Z" fill="#a8e422"/><path d="m64 63 23-12 26 13-24 15Z" fill="#ffd52c"/><path d="m64 63 25 16v29L64 92Z" fill="#ffd52c"/><path d="m89 79 24-15v29L89 108Z" fill="#ffd52c"/></g></svg>
-                    <img class="ftc-gallery-laptop" src="{{ asset('laptop-ornament-no-glow.png') }}" alt="">
+                    <img class="ftc-gallery-laptop" src="{{ asset('laptop-ornament-no-glow.webp') }}" alt="">
                 </div>
                 <div class="section-action"><a class="button button-blue" href="{{ url('/gallery') }}">Lihat Semua Dokumentasi <span aria-hidden="true">→</span></a></div>
             </div>
         </section>
 
         <section id="karya" class="projects" aria-labelledby="karya-title">
-            <div class="ftc-flow-background ftc-karya-flow" style="background-image:url('{{ asset('karya-background-repaired.png') }}')" aria-hidden="true"></div>
+            <div class="ftc-flow-background ftc-karya-flow" style="background-image:url('{{ asset('karya-background-repaired.webp') }}')" aria-hidden="true"></div>
             <div class="projects-heading container">
                 <h2 id="karya-title" class="sr-only">Karya-Karya Dari Peserta</h2>
             </div>
             <div class="ftc-karya-board container">
                 <svg class="ftc-karya-ribbon" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="karya-ribbon-blue" x2="0" y2="1"><stop stop-color="#069dff"/><stop offset="1" stop-color="#0074ed"/></linearGradient><linearGradient id="karya-ribbon-lime"><stop stop-color="#d7ed00"/><stop offset=".45" stop-color="#ffd600"/><stop offset="1" stop-color="#bde300"/></linearGradient></defs><path d="M0 0 C180 36 440 42 720 42 C900 42 940 13 1080 11 S1340 8 1440 0 V64 H0Z" fill="white"/><path d="M0 3 C180 39 440 45 720 45 C900 45 940 16 1080 14 S1340 11 1440 3 V11 C1340 19 1220 21 1080 22 S900 53 720 53 C440 53 180 45 0 11Z" fill="url(#karya-ribbon-lime)"/><path d="M0 17 C180 49 440 57 720 57 C900 57 940 28 1080 26 S1340 25 1440 17 V64 H0Z" fill="url(#karya-ribbon-blue)"/></svg>
-                <div class="ftc-karya-content"><img src="{{ asset('konten-karya-brand.png') }}" alt="Karya peserta FTC Clevio" class="ftc-karya-background"></div>
-                <img src="{{ asset('karya-karakter.png') }}" alt="Dua kreator muda menggunakan laptop dan tablet" class="ftc-karya-character">
+                <div class="ftc-karya-content"><img src="{{ asset('konten-karya-brand.webp') }}" alt="Karya peserta FTC Clevio" class="ftc-karya-background"></div>
+                <img src="{{ asset('karya-karakter.webp') }}" alt="Dua kreator muda menggunakan laptop dan tablet" class="ftc-karya-character">
                 @foreach($featuredProjectIds as $index => $projectId)
                     @php
                         $i = $index + 1;
                         $project = $featuredProjects[$projectId];
-                        $thumbnailSource = $project['thumbnail'] ? asset($project['thumbnail']) : asset('ftc-shared-image.jpg');
+                        $thumbnailSource = asset($project['thumbnail'] ?? 'ftc-shared-image.webp');
                     @endphp
                     <a class="ftc-karya-card ftc-karya-card-{{ $i }}" href="{{ url('/projects/'.$projectId) }}" aria-label="Buka {{ $project['title'] }} — {{ $project['participants_display'] }} — {{ $project['school_display'] }}">
-                        <span class="ftc-karya-card-shell"><span class="ftc-karya-card-surface"><span class="ftc-karya-card-media"><img src="{{ $thumbnailSource }}" alt="Thumbnail {{ $project['title'] }}"><span class="ftc-karya-card-category">{{ $project['level'] ?: 'Level belum dicantumkan' }}</span></span><span class="ftc-karya-card-data"><strong class="ftc-karya-card-title">{{ $project['title'] }}</strong><span class="ftc-karya-card-school">{{ $project['school_display'] }}</span><span class="ftc-karya-card-participants">Peserta: {{ $project['participants_display'] }}</span></span></span>@if($i === 1)<img class="ftc-karya-card-cubes" src="{{ asset('karya-cubes.png') }}" alt="">@endif @if($i === 4)<img class="ftc-karya-card-laptop" src="{{ asset('karya-laptop-repaired.png') }}" alt="">@endif</span>
+                        <span class="ftc-karya-card-shell"><span class="ftc-karya-card-surface"><span class="ftc-karya-card-media"><img src="{{ $thumbnailSource }}" alt="Thumbnail {{ $project['title'] }}"><span class="ftc-karya-card-category">{{ $project['level'] ?: 'Level belum dicantumkan' }}</span></span><span class="ftc-karya-card-data"><strong class="ftc-karya-card-title">{{ $project['title'] }}</strong><span class="ftc-karya-card-school">{{ $project['school_display'] }}</span><span class="ftc-karya-card-participants">Peserta: {{ $project['participants_display'] }}</span></span></span>@if($i === 1)<img class="ftc-karya-card-cubes" src="{{ asset('karya-cubes.webp') }}" alt="">@endif @if($i === 4)<img class="ftc-karya-card-laptop" src="{{ asset('karya-laptop-repaired.webp') }}" alt="">@endif</span>
                     </a>
                 @endforeach
-                <img src="{{ asset('karya-rocket.png') }}" alt="" class="ftc-karya-rocket">
-                <img src="{{ asset('karya-code-bubble.png') }}" alt="" class="ftc-karya-code">
-                <img src="{{ asset('karya-code-bubble.png') }}" alt="" class="ftc-karya-code-left">
+                <img src="{{ asset('karya-rocket.webp') }}" alt="" class="ftc-karya-rocket">
+                <img src="{{ asset('karya-code-bubble.webp') }}" alt="" class="ftc-karya-code">
+                <img src="{{ asset('karya-code-bubble.webp') }}" alt="" class="ftc-karya-code-left">
             </div>
                 <div class="section-action"><a class="button button-blue" href="{{ url('/projects') }}">Lihat Semua Karya <span aria-hidden="true">→</span></a></div>
         </section>
     </main>
 
     <footer id="kontak" class="poster-footer ftc-site-footer">
-        <img class="poster-footer-reference" src="{{ asset('bg-footer.png') }}" data-parallax-ornament data-parallax-distance="6" alt="" aria-hidden="true">
+        <img class="poster-footer-reference" src="{{ asset('bg-footer.webp') }}" data-parallax-ornament data-parallax-distance="6" alt="" aria-hidden="true">
         <div class="poster-footer-surface">
             <section class="poster-footer-brand">
-                <a class="logo" href="#top" aria-label="Clevio — kembali ke Homepage"><img src="{{ asset('footer-clevio-logo.png') }}" alt="Clevio Innovator Camp"></a>
+                <a class="logo" href="#top" aria-label="Clevio — kembali ke Homepage"><img src="{{ asset('footer-clevio-logo.webp') }}" alt="Clevio Innovator Camp"></a>
             </section>
             <div class="poster-footer-grid">
                 <section class="poster-footer-column">
@@ -244,8 +244,8 @@
                     <p class="poster-footer-notice" data-social-notice role="status"></p>
                 </section>
                 <div class="poster-footer-art" aria-hidden="true">
-                    <img src="{{ asset('karya-rocket.png') }}" alt="">
-                    <img src="{{ asset('ftc-hero-scene.png') }}" alt="">
+                    <img src="{{ asset('karya-rocket.webp') }}" alt="">
+                    <img src="{{ asset('ftc-hero-scene.webp') }}" alt="">
                     <span><svg viewBox="0 0 64 64"><path d="M14 12h36v30H14z" fill="#fff" stroke="#06368e" stroke-width="4"/><path d="m8 47 6-5h36l6 5-3 5H11z" fill="#7df218" stroke="#06368e" stroke-width="4" stroke-linejoin="round"/><path d="m27 23-6 5 6 5m10-10 6 5-6 5m-5-13-3 16" fill="none" stroke="#7d45e7" stroke-width="4" stroke-linecap="round"/></svg></span>
                 </div>
             </div>
