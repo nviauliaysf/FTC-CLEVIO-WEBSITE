@@ -23,9 +23,10 @@
     </main>
 @else
     <div id="top" class="ftc-detail-page" data-project-detail data-game-enabled="{{ $hasGameplay ? 'true' : 'false' }}" data-initial-tab="{{ $hasGameplay ? 'game' : ($hasVideo ? 'video' : 'game') }}">
-        <div class="ftc-detail-background" aria-hidden="true"></div>
+        <div class="ftc-detail-background" aria-hidden="true">
+            <img class="ftc-detail-background-image" src="{{ asset('project-detail-mobile-background-hd.webp') }}" alt="">
+        </div>
         <main class="ftc-detail-main">
-            <img class="ftc-detail-mobile-ornament" src="{{ asset('karya-code-bubble.webp') }}" alt="" aria-hidden="true">
             <div class="ftc-detail-kicker">LEVEL: {{ $project['level'] ?: 'Level belum dicantumkan' }}</div>
             <h1>{{ $title }}</h1>
             <div class="ftc-detail-heading-row">
@@ -98,6 +99,8 @@
                     </div>
                 @endif
             </div>
+
+            <img class="ftc-detail-mobile-ornament" src="{{ asset('karya-code-bubble.webp') }}" alt="" aria-hidden="true">
         </main>
 
         <div class="ftc-detail-page-end" aria-hidden="true"></div>
