@@ -102,6 +102,7 @@
 .ftc-home .ftc-timeline-source > .ftc-timeline-foreground { z-index: 4; }
 .ftc-flow-background { position: absolute; inset: 0; z-index: -1; background-position: center; background-repeat: no-repeat; background-size: cover; -webkit-mask-image: linear-gradient(to bottom,transparent,black 16%,black 80%,transparent); mask-image: linear-gradient(to bottom,transparent,black 16%,black 80%,transparent); pointer-events: none; }
 .ftc-timeline-foreground { position: relative; width: 96%; max-width: 941px; min-width: 0; mix-blend-mode: multiply; }
+.ftc-timeline-mobile-heading { display: none; }
 .ftc-timeline-title { position: relative; z-index: 1; display: block; width: 100%; height: auto; }
 .ftc-timeline-ribbon { position: absolute; z-index: 1; top: 35.9%; left: 50%; display: block; width: 100vw; height: clamp(12px,2vw,24px); max-width: none; pointer-events: none; transform: translate(-50%,-50%); }
 .ftc-timeline-ribbon-mobile { display: none; }
@@ -158,6 +159,7 @@
 .ftc-karya-flow { z-index: -1; -webkit-mask-image: linear-gradient(to bottom,transparent,black 16%,black 80%,transparent); mask-image: linear-gradient(to bottom,transparent,black 16%,black 80%,transparent); }
 .ftc-karya-ribbon { position: absolute; top: calc(47.08% - 2.916667vw); left: 50%; z-index: 2; display: block; width: 100vw; height: auto; aspect-ratio: 1440 / 64; max-width: none; transform: translateX(-50%); pointer-events: none; }
 .ftc-karya-content { position: relative; z-index: 1; width: 100%; height: 100%; mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1671' height='941' viewBox='0 0 1671 941'%3E%3Cdefs%3E%3Cmask id='cut' maskUnits='userSpaceOnUse' x='0' y='0' width='1671' height='941'%3E%3Crect width='1671' height='941' fill='white'/%3E%3Crect x='0' y='498' width='1671' height='443' fill='black'/%3E%3Crect x='1390' y='190' width='165' height='155' fill='black'/%3E%3Cpath d='M632 174 650 193 670 202 693 177 713 164 735 165 752 156 769 139 784 113 799 82 808 43 801 28 785 24 761 30 737 44 713 65 695 79 679 84 667 99 662 116 671 125 657 145Z' fill='black'/%3E%3Cpath d='M0 325 C300 382 500 435 730 445 L1130 460 C1300 460 1500 355 1671 325 V498 H0Z' fill='black'/%3E%3C/mask%3E%3C/defs%3E%3Crect width='1671' height='941' fill='white' mask='url(%23cut)'/%3E%3C/svg%3E"); -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1671' height='941' viewBox='0 0 1671 941'%3E%3Cdefs%3E%3Cmask id='cut' maskUnits='userSpaceOnUse' x='0' y='0' width='1671' height='941'%3E%3Crect width='1671' height='941' fill='white'/%3E%3Crect x='0' y='498' width='1671' height='443' fill='black'/%3E%3Crect x='1390' y='190' width='165' height='155' fill='black'/%3E%3Cpath d='M632 174 650 193 670 202 693 177 713 164 735 165 752 156 769 139 784 113 799 82 808 43 801 28 785 24 761 30 737 44 713 65 695 79 679 84 667 99 662 116 671 125 657 145Z' fill='black'/%3E%3Cpath d='M0 325 C300 382 500 435 730 445 L1130 460 C1300 460 1500 355 1671 325 V498 H0Z' fill='black'/%3E%3C/mask%3E%3C/defs%3E%3Crect width='1671' height='941' fill='white' mask='url(%23cut)'/%3E%3C/svg%3E"); mask-size: 100% 100%; -webkit-mask-size: 100% 100%; mask-repeat: no-repeat; -webkit-mask-repeat: no-repeat; }
+.ftc-karya-mobile-title { display: none; }
 .ftc-karya-background { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-width: none; object-fit: fill; }
 .ftc-karya-character { position: absolute; top: 6%; left: 46%; z-index: 0; display: block; width: 33%; max-width: none; }
 .ftc-karya-card { position: absolute; z-index: 10; overflow: visible; width: 20.467%; height: 36.344%; }
@@ -256,11 +258,13 @@
     .ftc-home .nav-cta { display: none; }
     .ftc-home .ftc-home-hero { padding-top: clamp(28px,10vw,48px) !important; background: #eef6ff; }
     .ftc-home .ftc-home-hero::before { position: absolute; z-index: 3; top: 0; right: 0; left: 0; display: block !important; height: clamp(54px,15vw,88px); background: linear-gradient(180deg,#eef6ff 0%,rgb(238 246 255 / 92%) 40%,transparent 100%); filter: blur(7px); content: ''; pointer-events: none; }
-    .ftc-home .ftc-home-hero .hero-poster-frame { height: auto; min-height: 0; aspect-ratio: 1672 / 815; background: #eef6ff; }
-    .ftc-home .hero.hero-wide .hero-poster-original { object-fit: contain; object-position: center; background: #eef6ff; }
-    .ftc-home .hero.hero-wide .hero-poster-actions { position: absolute; top: auto; right: auto; bottom: 9%; left: -2%; width: 50%; margin: 0; }
-    .ftc-home .hero-actions { transform: translateY(-4px); }
-    .ftc-poster-cta { width: clamp(88px,24vw,128px); min-height: 0; }
+    .ftc-home .ftc-home-hero .hero-poster-frame { height: auto; min-height: 0; aspect-ratio: 3 / 4; background: #eef6ff url('/home-hero-mobile-background.webp') center bottom / cover no-repeat; }
+    .ftc-home .hero-poster-canvas::before { position: absolute; z-index: 1; top: 10%; left: 50%; display: block; width: 84%; aspect-ratio: 1.78; background: url('/ftc-integrity-logo.webp') center / contain no-repeat; transform: translateX(-50%); content: ''; pointer-events: none; }
+    .ftc-home .hero-poster-canvas::after { position: absolute; z-index: 0; inset: 0; display: block; background: linear-gradient(180deg, rgb(238 246 255 / 92%) 0%, rgb(238 246 255 / 56%) 28%, transparent 52%); content: ''; pointer-events: none; }
+    .ftc-home .hero.hero-wide .hero-poster-original { opacity: 0; object-fit: cover; object-position: center; background: transparent; }
+    .ftc-home .hero.hero-wide .hero-poster-actions { position: absolute; z-index: 4; top: auto; right: auto; bottom: 4%; left: 50%; width: 100%; margin: 0; transform: translateX(-50%); }
+    .ftc-home .hero-actions { transform: none; }
+    .ftc-poster-cta { width: clamp(160px,48vw,220px); min-height: 0; }
     .ftc-partners > h2 { padding: 4px 12px; font-size: clamp(17px,4.8vw,20px); }
     .ftc-partner-viewport { width: calc(100% - 28px); }
     .ftc-partner-copy { width: 760px; }
@@ -270,6 +274,7 @@
     .ftc-home .about-content { display: flex; width: calc(100% - 32px); flex-direction: column; gap: 0; padding-top: 34px; padding-bottom: 20px; }
     .ftc-home .about-copy { display: contents; }
     .ftc-home .about-content h2 { order: 1; margin: 0; font-size: clamp(23px,7vw,32px); line-height: 1.08; text-align: center; }
+    .ftc-home .about .ftc-about-dots { display: none; }
     .ftc-home .about-visual-wrap { order: 2; width: min(76%,300px); margin: 12px auto 0; }
     .ftc-home .about-visual-wrap .ftc-about-visual-rocket { top: -18px; right: -2px; width: 46px !important; }
     .ftc-home .about-description { order: 3; width: 100%; }
@@ -282,12 +287,13 @@
     .ftc-home .ftc-stat-panel dl > div { border-right: 0; }
     .ftc-timeline-source { align-items: flex-start; padding: 0 0 20px; }
     .ftc-timeline-foreground { display: flex; width: 100%; max-width: none; flex-direction: column; align-items: center; overflow: hidden; padding-bottom: 10px; }
-    .ftc-timeline-title { position: relative; order: 0; width: 100%; height: clamp(92px,24vw,118px); object-fit: cover; object-position: top center; }
+    .ftc-timeline-mobile-heading { position: absolute; z-index: 3; top: 18px; left: 0; display: block; width: 100%; margin: 0; color: #1534b5; font: 600 clamp(23px,7vw,32px)/1.08 Fredoka, sans-serif; text-align: center; }
+    .ftc-timeline-title { position: relative; order: 0; width: 100%; height: clamp(110px,30vw,140px); margin: 0; opacity: 0; object-fit: cover; object-position: top center; }
     .ftc-timeline-ribbon { top: 50%; left: 50%; width: 260%; height: 8px; transform: translate(-50%,-50%) rotate(90deg) scaleY(21); transform-origin: center; }
     .ftc-timeline-ribbon-fill { display: none; }
     .ftc-timeline-ribbon-mobile { display: block; }
-    .ftc-timeline-stages { position: relative; top: auto; right: auto; bottom: auto; left: auto; z-index: 2; display: flex; width: 100%; flex-direction: column; align-items: center; gap: 8px; margin: -10px auto 0; order: 1; }
-    .ftc-timeline-stages > div { width: min(30vw,128px); }
+    .ftc-timeline-stages { position: relative; top: auto; right: auto; bottom: auto; left: auto; z-index: 2; display: flex; width: 100%; flex-direction: column; align-items: center; gap: 2px; margin: -24px auto 0; order: 1; }
+    .ftc-timeline-stages > div { width: min(25vw,104px); }
     .ftc-timeline-stages > div:nth-child(odd) { align-self: flex-start; margin-left: 18%; }
     .ftc-timeline-stages > div:nth-child(even) { align-self: flex-end; margin-right: 18%; }
     .ftc-timeline-depth-layer { inset: 63% 0 1%; }
@@ -306,13 +312,21 @@
     .ftc-home .gallery-grid { width: 92%; margin: 0 auto; gap: 6px; padding: 8px; border-radius: 14px; }
     .ftc-home .gallery-item { border-radius: 16px; }
     .ftc-home .gallery-item img { min-height: 72px; padding: 4px; object-fit: cover; }
-    .ftc-home .gallery-item:nth-child(7) { grid-column: 1 / -1; aspect-ratio: 16 / 7; }
+    .ftc-home .gallery-item:nth-child(-n+3) { display: none; }
+    .ftc-home .gallery-item:nth-child(4) { grid-column: 1; grid-row: 2 / span 2; aspect-ratio: .64; }
+    .ftc-home .gallery-item:nth-child(5) { grid-column: 2; grid-row: 2; aspect-ratio: 1.3; }
+    .ftc-home .gallery-item:nth-child(6) { grid-column: 2; grid-row: 3; aspect-ratio: 1.3; }
+    .ftc-home .gallery-item:nth-child(7) { grid-column: 1 / -1; grid-row: 1; aspect-ratio: 16 / 7; }
+    .ftc-gallery-rocket { top: 1%; right: 3%; width: 8%; }
     .ftc-home .section-action { margin-top: 18px; }
     .ftc-home .section-action .button { min-height: 38px; padding: 8px 14px; font-size: clamp(11px,3.2vw,14px); }
     .ftc-home .projects { padding-top: 4px; }
     .ftc-home .projects-heading { position: relative; z-index: 50; display: block; width: 44%; height: clamp(56px,14vw,60px); margin: 0 0 8px 16px; opacity: 1 !important; visibility: visible !important; transform: translateY(18px) !important; }
-    .ftc-home .projects-heading::before { display: block; width: 100%; height: 100%; background: url('/konten-karya-brand.webp') 12% 15.5% / 320% auto no-repeat; content: ''; }
-    .ftc-home .projects-heading h2.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); clip-path: inset(50%); white-space: nowrap; }
+    .ftc-home .projects-heading::before { display: none; }
+    .ftc-home .projects-heading h2.sr-only { position: relative; width: 100%; height: auto; margin: 0; overflow: visible; clip: auto; clip-path: none; color: var(--blue); font-family: "Fredoka", sans-serif; font-size: clamp(16px,5vw,22px); font-weight: 700; line-height: 1.05; text-align: left; white-space: normal; }
+    .ftc-home .projects-heading h2.sr-only { visibility: hidden; }
+    .ftc-karya-mobile-title { position: absolute; top: 10px; left: 0; z-index: 15; display: block; width: 48%; height: 96px; overflow: hidden; pointer-events: none; }
+    .ftc-karya-mobile-title img { display: block; width: 250%; max-width: none; height: auto; }
     .ftc-karya-board { display: grid; width: calc(100% - 32px); aspect-ratio: 1 / 1.18; grid-template-columns: repeat(2,minmax(0,1fr)); grid-template-rows: repeat(2,minmax(0,1fr)); gap: 14px; padding: 24% 0 8px; box-sizing: border-box; transform: translateY(-65px); }
     .ftc-karya-content { position: absolute; inset: 0; width: 100%; height: 100%; }
     .ftc-karya-card { position: relative; top: 18px !important; right: auto !important; bottom: auto !important; left: auto !important; width: 100%; height: auto; aspect-ratio: 1.18; transform: none !important; }
@@ -324,8 +338,8 @@
     .ftc-karya-card-title { font-size: clamp(8px,2.5vw,12px); }
     .ftc-karya-card-school,.ftc-karya-card-participants { font-size: clamp(7px,1.9vw,10px); }
     .ftc-karya-card-category { font-size: clamp(7px,1.8vw,10px); }
-    .ftc-home .projects .section-action { margin-top: 24px; padding-bottom: 12px; }
-    .ftc-karya-character { top: 3%; left: 64%; width: 30%; }
+    .ftc-home .projects .section-action { margin-top: -40px; padding-bottom: 12px; }
+    .ftc-karya-character { top: 3%; left: 64%; width: 34%; }
     .ftc-karya-ribbon { top: 20%; }
     .ftc-karya-rocket { top: 2%; left: 44%; width: 13%; }
     .ftc-karya-code { top: 20%; right: 1%; width: 10%; }

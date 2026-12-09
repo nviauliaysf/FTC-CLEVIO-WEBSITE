@@ -1,8 +1,7 @@
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { ScrollToPlugin } from 'gsap/ScrollToPlugin';
 
-gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+gsap.registerPlugin(ScrollTrigger);
 
 const page = document.querySelector('.ftc-gallery-page');
 if (page) {
@@ -64,11 +63,7 @@ if (page) {
     window.addEventListener('resize', updateTopButton);
     updateTopButton();
     topButton?.addEventListener('click', () => {
-        if (reducedMotion) {
-            window.scrollTo({ top: 0, behavior: 'auto' });
-            return;
-        }
-        gsap.to(window, { duration: 1.5, scrollTo: { y: 0, autoKill: false }, ease: 'power3.inOut' });
+        window.scrollTo({ top: 0, behavior: 'auto' });
     });
 
     if (reducedMotion) {

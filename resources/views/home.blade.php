@@ -135,8 +135,9 @@
                     <path class="ftc-timeline-ribbon-fill" d="M-10 10 C110 -3 170 -3 280 10 S450 25 560 10 S730 -3 840 10 S1010 25 1120 10 S1320 -3 1450 10 L1450 23 C1320 5 1230 5 1120 22 S950 35 840 22 S670 5 560 22 S390 35 280 22 S110 5 -10 23Z" fill="url(#timeline-ribbon-yellow)"/>
                     <path class="ftc-timeline-ribbon-fill" d="M-10 10 C45 20 85 18 125 12 C75 25 35 27 -10 23Z M1315 12 C1370 20 1415 17 1450 10 V23 C1405 27 1360 23 1315 12Z" fill="#87d74d" fill-opacity=".65"/>
                     <path class="ftc-timeline-ribbon-fill" d="m399 17 18-3-10 7Zm283-7 18-2-11 6Zm286 7 18-3-10 7Zm275-8 18-2-11 6Z" fill="#fffbd5"/>
-                    <path class="ftc-timeline-ribbon-mobile" d="M72 26 C150 26 220 26 309 26 C400 26 450 2 543 2 C636 2 680 26 776 26 C870 26 915 2 1011 2 C1105 2 1150 26 1245 26 C1330 26 1390 26 1450 26" fill="none" stroke="url(#timeline-ribbon-yellow)" stroke-width=".7" stroke-linecap="round"/>
+                    <path class="ftc-timeline-ribbon-mobile" d="M412 26 C450 2 543 2 636 2 C680 26 776 26 870 26 C915 2 1011 2 1105 2 C1150 26 1245 26 1330 26 C1390 26 1450 26 1450 26" fill="none" stroke="url(#timeline-ribbon-yellow)" stroke-width=".7" stroke-linecap="round"/>
                 </svg>
+                <h2 class="ftc-timeline-mobile-heading">Jadwal Kegiatan</h2>
                 <img class="ftc-timeline-title" src="{{ asset('timeline-title-layer.webp') }}" alt="Jadwal Kegiatan: Explore & Discover; Seleksi Administrasi; Build & Improve; Promote & Present; Showcase & Celebrate.">
                 <div class="ftc-timeline-stages" aria-hidden="true">
                     @foreach([1,2,3,4,5] as $stage)
@@ -188,6 +189,7 @@
             </div>
             <div class="ftc-karya-board container">
                 <svg class="ftc-karya-ribbon" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="karya-ribbon-blue" x2="0" y2="1"><stop stop-color="#069dff"/><stop offset="1" stop-color="#0074ed"/></linearGradient><linearGradient id="karya-ribbon-lime"><stop stop-color="#d7ed00"/><stop offset=".45" stop-color="#ffd600"/><stop offset="1" stop-color="#bde300"/></linearGradient></defs><path d="M0 0 C180 36 440 42 720 42 C900 42 940 13 1080 11 S1340 8 1440 0 V64 H0Z" fill="white"/><path d="M0 3 C180 39 440 45 720 45 C900 45 940 16 1080 14 S1340 11 1440 3 V11 C1340 19 1220 21 1080 22 S900 53 720 53 C440 53 180 45 0 11Z" fill="url(#karya-ribbon-lime)"/><path d="M0 17 C180 49 440 57 720 57 C900 57 940 28 1080 26 S1340 25 1440 17 V64 H0Z" fill="url(#karya-ribbon-blue)"/></svg>
+                <div class="ftc-karya-mobile-title" aria-hidden="true"><img src="{{ asset('konten-karya-brand.webp') }}" alt=""></div>
                 <div class="ftc-karya-content"><img src="{{ asset('konten-karya-brand.webp') }}" alt="Karya peserta FTC Clevio" class="ftc-karya-background"></div>
                 <img src="{{ asset('karya-karakter.webp') }}" alt="Dua kreator muda menggunakan laptop dan tablet" class="ftc-karya-character">
                 @foreach($featuredProjectIds as $index => $projectId)
