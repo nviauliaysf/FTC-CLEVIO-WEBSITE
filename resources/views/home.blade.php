@@ -135,7 +135,7 @@
                     <path class="ftc-timeline-ribbon-fill" d="M-10 10 C110 -3 170 -3 280 10 S450 25 560 10 S730 -3 840 10 S1010 25 1120 10 S1320 -3 1450 10 L1450 23 C1320 5 1230 5 1120 22 S950 35 840 22 S670 5 560 22 S390 35 280 22 S110 5 -10 23Z" fill="url(#timeline-ribbon-yellow)"/>
                     <path class="ftc-timeline-ribbon-fill" d="M-10 10 C45 20 85 18 125 12 C75 25 35 27 -10 23Z M1315 12 C1370 20 1415 17 1450 10 V23 C1405 27 1360 23 1315 12Z" fill="#87d74d" fill-opacity=".65"/>
                     <path class="ftc-timeline-ribbon-fill" d="m399 17 18-3-10 7Zm283-7 18-2-11 6Zm286 7 18-3-10 7Zm275-8 18-2-11 6Z" fill="#fffbd5"/>
-                    <path class="ftc-timeline-ribbon-mobile" d="M412 26 C450 2 543 2 636 2 C680 26 776 26 870 26 C915 2 1011 2 1105 2 C1150 26 1245 26 1330 26 C1390 26 1450 26 1450 26" fill="none" stroke="url(#timeline-ribbon-yellow)" stroke-width=".7" stroke-linecap="round"/>
+                    <path class="ftc-timeline-ribbon-mobile" d="M412 26 C450 2 543 2 636 2 C680 26 776 26 870 26 C915 2 990 2 1034 2 C1055 8 1080 20 1080 20" fill="none" stroke="url(#timeline-ribbon-yellow)" stroke-width=".7" stroke-linecap="round"/>
                 </svg>
                 <h2 class="ftc-timeline-mobile-heading">Jadwal Kegiatan</h2>
                 <img class="ftc-timeline-title" src="{{ asset('timeline-title-layer.webp') }}" alt="Jadwal Kegiatan: Explore & Discover; Seleksi Administrasi; Build & Improve; Promote & Present; Showcase & Celebrate.">

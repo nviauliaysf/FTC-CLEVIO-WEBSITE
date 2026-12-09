@@ -1,6 +1,7 @@
 .ftc-detail-page { position: relative; min-height: 100vh; overflow-x: hidden; isolation: isolate; color: #173184; background: #e5f5ff; font-family: Nunito,sans-serif; }
 .ftc-detail-background { position: absolute; z-index: -1; inset: 0; min-height: 100%; background: url('/karya-background-aligned.webp') top center/100% auto repeat-y; pointer-events: none; }
 .ftc-detail-main { position: relative; width: calc(100% - 32px); max-width: 960px; margin: 0 auto; padding: 32px 0 112px; }
+.ftc-detail-mobile-ornament { display: none; }
 .ftc-detail-kicker { margin-bottom: 8px; color: #475569; font-size: 14px; font-weight: 800; line-height: 1.625; }
 .ftc-detail-main h1 { margin: 0; color: #1c2d8c; font: 600 clamp(28px,3vw,36px)/1.1 Fredoka,sans-serif; letter-spacing: -.025em; }
 .ftc-detail-heading-row { display: flex; flex-direction: column; justify-content: space-between; gap: 16px; margin: 12px 0 16px; }
@@ -30,10 +31,57 @@
 .ftc-game-shell:fullscreen .ftc-game-controls { position: absolute; top: 16px; right: auto; bottom: auto; left: 16px; z-index: 30; }
 .ftc-game-shell:fullscreen .ftc-game-fullscreen { border-color: #fff; color: #073b96; background: #fff; box-shadow: 0 4px 12px rgb(0 0 0 / 24%); }
 .ftc-video-player { position: relative; width: 100%; padding: 12px 12px 20px; }.ftc-video-shell { position: relative; width: 100%; }.ftc-video-frame { position: relative; width: 100%; aspect-ratio: 16/9; overflow: hidden; border-radius: 12px; background: #000; }.ftc-video-frame video { display: block; width: 100%; height: 100%; max-height: none; background: #e7f5ff; object-fit: contain; }.ftc-video-controls { position: absolute; z-index: 4; inset: auto 0 0; padding: 32px 12px 4px; color: white; pointer-events: auto; background: linear-gradient(to top,rgb(0 0 0 / 95%),rgb(0 0 0 / 70%),transparent); }.ftc-video-control-row { display: flex; align-items: center; gap: 4px; }.ftc-video-controls button { display: grid; width: 44px; height: 44px; flex-shrink: 0; place-items: center; border: 0; border-radius: 8px; color: white; background: transparent; cursor: pointer; }.ftc-video-controls button:hover { background: rgb(255 255 255 / 20%); }.ftc-video-controls button:focus-visible { outline: 2px solid white; }.ftc-video-controls button svg { width: 20px; height: 20px; }.ftc-video-spacer { flex: 1; }.ftc-video-controls input { display: block; width: 100%; height: 44px; cursor: pointer; touch-action: auto; pointer-events: auto; accent-color: white; }.ftc-video-controls input:disabled { cursor: wait; }.ftc-video-shell:fullscreen { z-index: 200; display: flex; width: 100vw; height: 100dvh; align-items: center; justify-content: center; background: #000; }.ftc-video-shell:fullscreen .ftc-video-frame { display: flex; width: 100%; height: 100%; aspect-ratio: 16/9; align-items: center; justify-content: center; border-radius: 0; }.ftc-video-shell:fullscreen .ftc-video-frame video { width: 100%; height: 100%; max-height: 100dvh; background: #000; }.ftc-detail-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.ftc-detail-floating-home { position: fixed; right: max(22px,env(safe-area-inset-right)); bottom: max(22px,env(safe-area-inset-bottom)); z-index: 55; display: grid; width: 56px; height: 56px; place-items: center; border-radius: 50%; color: white; background: #79cf00; box-shadow: 0 5px 14px rgb(54 109 54 / 18%); }.ftc-detail-floating-home svg { width: 25px; height: 25px; }.ftc-detail-floating-top { position: fixed; right: calc(max(22px,env(safe-area-inset-right)) + 68px); bottom: max(22px,env(safe-area-inset-bottom)); z-index: 55; display: grid; width: 56px; height: 56px; min-height: 56px; place-items: center; padding: 0; border: 1px solid #d0ddec; border-radius: 50%; color: #073b96; background: white; box-shadow: 0 5px 14px #366d362e; font: 500 14px Fredoka,sans-serif; cursor: pointer; }.ftc-detail-floating-top[hidden] { display:none; }.ftc-detail-floating-top span { font-size: 28px; line-height: 1; }
+.ftc-detail-floating-home { position: fixed; right: max(22px,env(safe-area-inset-right)); bottom: max(22px,env(safe-area-inset-bottom)); z-index: 55; display: grid; width: 56px; height: 56px; place-items: center; border-radius: 50%; color: white; background: #79cf00; box-shadow: 0 5px 14px rgb(54 109 54 / 18%); }.ftc-detail-floating-home svg { width: 25px; height: 25px; }
 .ftc-detail-not-found { display: grid; min-height: 100vh; place-items: center; padding: 24px; color: #172554; background: #e8f6ff; text-align: center; }.ftc-detail-not-found h1 { margin: 0; font: 600 30px Fredoka,sans-serif; }.ftc-detail-not-found p { margin: 12px 0 24px; }
 @media (min-width:768px) { .ftc-detail-main { width: calc(100% - 96px); padding-top: 48px; }.ftc-detail-heading-row { flex-direction: row; align-items: center; }.ftc-detail-media-panel { min-height: 440px; }.ftc-playable-demo { padding: 16px; }.ftc-video-player { padding: 20px; }.ftc-video-controls { padding-right: 16px; padding-left: 16px; } }
 @media (max-width:767px) {
+    html:has(.ftc-detail-page),
+    body:has(.ftc-detail-page) {
+        height: 100%;
+        overflow: hidden;
+    }
+
+    .ftc-detail-page {
+        height: 100dvh;
+        min-height: 100dvh;
+        overflow: hidden;
+    }
+
+    .ftc-detail-page .ftc-detail-background {
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        width: 100vw;
+        height: 100dvh;
+        min-height: 100dvh;
+        background-color: #e5f5ff;
+        background-image: url('/project-detail-mobile-background.webp?v=2');
+        background-position: top center;
+        background-size: auto 90%;
+        background-repeat: no-repeat;
+    }
+
+    .ftc-detail-mobile-ornament {
+        display: block;
+        position: absolute;
+        z-index: 10;
+        top: 10px;
+        right: 10px;
+        width: clamp(32px, 8vw, 48px);
+        height: auto;
+        pointer-events: none;
+    }
+
+    .ftc-detail-main > * {
+        position: relative;
+        z-index: 11;
+    }
+
+    .ftc-detail-main > .ftc-detail-mobile-ornament {
+        position: absolute;
+        z-index: 10;
+    }
+
     .ftc-game-frame { opacity: .28; pointer-events: none; }
     .ftc-game-mobile-note { position: absolute; z-index: 25; inset: 0 auto auto 0; display: flex; width: 100%; aspect-ratio: 16/9; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 20px; border-radius: 16px; color: #173184; background: rgb(255 255 255 / 72%); box-shadow: inset 0 0 24px rgb(255 255 255 / 30%); text-align: center; backdrop-filter: blur(2px); pointer-events: auto; }
     .ftc-game-mobile-note strong { font: 600 clamp(17px,5vw,24px)/1.15 Fredoka,sans-serif; }

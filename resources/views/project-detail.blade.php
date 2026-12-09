@@ -25,6 +25,7 @@
     <div id="top" class="ftc-detail-page" data-project-detail data-game-enabled="{{ $hasGameplay ? 'true' : 'false' }}" data-initial-tab="{{ $hasGameplay ? 'game' : ($hasVideo ? 'video' : 'game') }}">
         <div class="ftc-detail-background" aria-hidden="true"></div>
         <main class="ftc-detail-main">
+            <img class="ftc-detail-mobile-ornament" src="{{ asset('karya-code-bubble.webp') }}" alt="" aria-hidden="true">
             <div class="ftc-detail-kicker">LEVEL: {{ $project['level'] ?: 'Level belum dicantumkan' }}</div>
             <h1>{{ $title }}</h1>
             <div class="ftc-detail-heading-row">
@@ -100,7 +101,6 @@
         </main>
 
         <div class="ftc-detail-page-end" aria-hidden="true"></div>
-        <button type="button" class="ftc-detail-floating-top" data-detail-top hidden aria-label="Kembali ke atas"><span aria-hidden="true">↑</span></button>
         <a class="ftc-detail-floating-home" href="{{ $backUrl }}" aria-label="Kembali ke Halaman Karya">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 11 8-7 8 7v9H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 20v-6h6v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
         </a>

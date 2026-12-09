@@ -134,7 +134,26 @@ if (page) {
     };
     playButton?.addEventListener('click', () => { if (video.paused) void video.play().catch(() => {}); else video.pause(); });
     muteButton?.addEventListener('click', () => { video.muted = !video.muted; syncVideo(); });
-    fullscreenButton?.addEventListener('click', () => { if (document.fullscreenElement) void document.exitFullscreen(); else void videoShell?.requestFullscreen?.(); });
+    const lockVideoLandscape = async () => {
+        const orientation = window.screen?.orientation;
+        if (!window.matchMedia('(max-width: 767px)').matches || !orientation?.lock) return;
+        try { await orientation.lock('landscape'); } catch {}
+    };
+    const unlockVideoOrientation = () => {
+        const orientation = window.screen?.orientation;
+        if (!orientation?.unlock) return;
+        try { orientation.unlock(); } catch {}
+    };
+    fullscreenButton?.addEventListener('click', async () => {
+        if (document.fullscreenElement) {
+            await document.exitFullscreen?.();
+            return;
+        }
+        try {
+            await videoShell?.requestFullscreen?.();
+            await lockVideoLandscape();
+        } catch {}
+    });
     const seekVideo = (ratio = Number(seek?.value)) => {
         if (!video || !seek || !Number.isFinite(video.duration) || video.duration <= 0 || !Number.isFinite(ratio)) return;
         const nextRatio = Math.min(1, Math.max(0, ratio));
@@ -188,11 +207,11 @@ if (page) {
         syncVideo();
     });
     ['durationchange','loadeddata','canplay'].forEach((event) => video?.addEventListener(event, prepareVideoSeek));
-    ['timeupdate','play','pause','volumechange'].forEach((event) => video?.addEventListener(event, syncVideo)); document.addEventListener('fullscreenchange', syncVideo); prepareVideoSeek(); syncVideo();
-
-    const topButton = page.querySelector('[data-detail-top]');
-    const updateTop = () => { const bottom = window.scrollY > 8 && Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight - 4; topButton.hidden = !bottom; };
-    window.addEventListener('scroll', updateTop, {passive:true}); window.addEventListener('resize', updateTop); updateTop();
-    topButton?.addEventListener('click', () => { window.scrollTo({top:0,behavior:'auto'}); });
+    ['timeupdate','play','pause','volumechange'].forEach((event) => video?.addEventListener(event, syncVideo));
+    document.addEventListener('fullscreenchange', () => {
+        syncVideo();
+        if (!document.fullscreenElement) unlockVideoOrientation();
+    });
+    prepareVideoSeek(); syncVideo();
     if (!reducedMotion) gsap.fromTo(page,{autoAlpha:0},{autoAlpha:1,duration:.45,ease:'power2.out'});
 }
