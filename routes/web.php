@@ -8,7 +8,23 @@ Route::get('/', function () {
 });
 
 Route::get('/gallery', function () {
-    return view('gallery');
+    $galleryFiles = collect(glob(public_path('documentation/*.webp')) ?: [])
+        ->sortBy(fn (string $path): int => crc32(strtolower(basename($path))))
+        ->map(fn (string $path): string => 'documentation/'.basename($path))
+        ->values();
+
+    $redPhoto = 'documentation/IMG_3966_converted.webp';
+    $yellowPhoto = 'documentation/IMG_3945_converted.webp';
+    $redIndex = $galleryFiles->search($redPhoto);
+    $yellowIndex = $galleryFiles->search($yellowPhoto);
+
+    if ($redIndex !== false && $yellowIndex !== false) {
+        $redValue = $galleryFiles[$redIndex];
+        $galleryFiles[$redIndex] = $galleryFiles[$yellowIndex];
+        $galleryFiles[$yellowIndex] = $redValue;
+    }
+
+    return view('gallery', compact('galleryFiles'));
 });
 
 Route::get('/projects', function () {

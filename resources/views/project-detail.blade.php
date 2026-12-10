@@ -24,7 +24,7 @@
 @else
     <div id="top" class="ftc-detail-page" data-project-detail data-game-enabled="{{ $hasGameplay ? 'true' : 'false' }}" data-initial-tab="{{ $hasGameplay ? 'game' : ($hasVideo ? 'video' : 'game') }}">
         <div class="ftc-detail-background" aria-hidden="true">
-            <img class="ftc-detail-background-image" src="{{ asset('project-detail-mobile-background-hd.webp') }}" alt="">
+            <img class="ftc-detail-background-image" src="{{ asset('project-detail-mobile-background.webp') }}" alt="">
         </div>
         <main class="ftc-detail-main">
             <div class="ftc-detail-kicker">LEVEL: {{ $project['level'] ?: 'Level belum dicantumkan' }}</div>

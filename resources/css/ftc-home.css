@@ -133,8 +133,8 @@
 .ftc-home .gallery-top > div img { display: block; width: min(620px,98%); height: auto; margin: 4px auto 0; }
 .ftc-home .gallery-top > p { max-width: 576px; margin: 20px auto 5px; color: #1234ae; font-size: 16px; line-height: 1.6; }
 .ftc-home .gallery-grid { position: relative; display: grid; grid-template-columns: repeat(2,1fr); grid-template-rows: none; gap: 8px; padding: 12px; border-radius: 16px; background: #0734c5; }
-.ftc-home .gallery-item { position: relative; min-height: 0; margin: 0; overflow: hidden; border-radius: 22px; background: #fff; }
-.ftc-home .gallery-item img { display: block; width: 100%; height: 100%; min-height: 96px; object-fit: contain; padding: 8px; }
+.ftc-home .gallery-item { position: relative; min-height: 0; margin: 0; overflow: hidden; border: 0; border-radius: 22px; background: #fff; box-shadow: none; }
+.ftc-home .gallery-item img { display: block; width: 100%; height: 100%; min-height: 96px; object-fit: cover; padding: 0; box-shadow: none; }
 .ftc-home .gallery-item:nth-child(1),.ftc-home .gallery-item:nth-child(4) { grid-row: span 2; }
 .ftc-home .gallery-item button { position: absolute; inset: 0; z-index: 3; width: 100%; min-height: 44px; border: 0; background: transparent; cursor: zoom-in; }
 .ftc-home .gallery-sticker { position: absolute; z-index: 4; left: 23%; top: 45%; display: none; width: 12%; min-height: 52px; place-items: center; border: 3px solid white; border-radius: 999px; background: #c8ef20; color: #08265e; font-size: 14px; line-height: 1.1; text-align: center; transform: rotate(-18deg); box-shadow: 0 5px 0 #b3e7fb; }
@@ -312,7 +312,7 @@
     .ftc-home .gallery-top > p { max-width: 92%; margin-top: 12px; font-size: 12px; line-height: 1.45; }
     .ftc-home .gallery-grid { width: 92%; margin: 0 auto; gap: 6px; padding: 8px; border-radius: 14px; }
     .ftc-home .gallery-item { border-radius: 16px; }
-    .ftc-home .gallery-item img { min-height: 72px; padding: 4px; object-fit: cover; }
+    .ftc-home .gallery-item img { min-height: 72px; padding: 0; object-fit: cover; }
     .ftc-home .gallery-item:nth-child(-n+3) { display: none; }
     .ftc-home .gallery-item:nth-child(4) { grid-column: 1; grid-row: 2 / span 2; aspect-ratio: .64; }
     .ftc-home .gallery-item:nth-child(5) { grid-column: 2; grid-row: 2; aspect-ratio: 1.3; }

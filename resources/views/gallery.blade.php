@@ -34,19 +34,18 @@
 
         <section class="ftc-gallery-grid-section" aria-label="Galeri dokumentasi Festival Technopreneur Clevio">
             <div class="ftc-gallery-masonry">
-                @for($i = 1; $i <= 20; $i++)
+                @foreach($galleryFiles as $i => $galleryImage)
                     @php
-                        $galleryImage = $i < 10 ? 'ftc-shared-image.webp' : 'documentation/documentation-'.str_pad($i, 2, '0', STR_PAD_LEFT).'.jpg';
                         $galleryLightboxImage = $galleryImage;
-                        $galleryRatio = ['.94', '1.38', '.76', '1.14', '.65', '1.08', '.82'][($i - 1) % 7];
-                        $galleryLabel = 'Dokumentasi '.str_pad($i, 2, '0', STR_PAD_LEFT);
+                        $galleryNumber = $i + 1;
+                        $galleryLabel = 'Dokumentasi '.str_pad($galleryNumber, 3, '0', STR_PAD_LEFT);
                     @endphp
-                    <figure class="ftc-gallery-item" style="aspect-ratio: {{ $galleryRatio }};">
-                        <img src="{{ asset($galleryImage) }}" alt="Ilustrasi We Are Clevio untuk {{ $galleryLabel }}">
+                    <figure class="ftc-gallery-item">
+                        <img src="{{ asset($galleryImage) }}" alt="{{ $galleryLabel }}" loading="lazy">
                         <button type="button" data-gallery-photo="{{ asset($galleryLightboxImage) }}" data-gallery-label="{{ $galleryLabel }}" aria-label="Buka foto {{ $galleryLabel }}"></button>
                         <figcaption>{{ $galleryLabel }}</figcaption>
                     </figure>
-                @endfor
+                @endforeach
             </div>
         </section>
     </main>
@@ -57,9 +56,8 @@
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m3 11 9-8 9 8M6 9v11h5v-6h3v6h4V9" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
 
-    <div class="ftc-gallery-lightbox" data-gallery-lightbox hidden role="dialog" aria-modal="true" aria-labelledby="gallery-lightbox-title">
+    <div class="ftc-gallery-lightbox" data-gallery-lightbox hidden role="dialog" aria-modal="true" aria-label="Pratinjau foto">
         <div class="ftc-gallery-lightbox-inner">
-            <h2 id="gallery-lightbox-title" data-gallery-lightbox-title></h2>
             <div class="ftc-gallery-lightbox-frame">
                 <img data-gallery-lightbox-image src="" alt="">
             </div>

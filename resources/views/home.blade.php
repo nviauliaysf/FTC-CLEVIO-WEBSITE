@@ -168,10 +168,22 @@
                     </div>
                     <p>Lihat berbagai momen seru dari para peserta, booth inovatif, sesi presentasi karya, hingga keseruan di sepanjang rangkaian festival.</p>
                 </div>
+                @php
+                    $homeDocumentationPhotos = [
+                        'IMG_3966_converted.webp',
+                        'IMG_3945_converted.webp',
+                        'IMG_3977_converted.webp',
+                        'IMG_3978.webp',
+                        'IMG_3936_converted.webp',
+                        'IMG_3990_converted.webp',
+                        'IMG_3904_converted.webp',
+                    ];
+                @endphp
                 <div class="gallery-grid">
-                    @for($i = 1; $i <= 7; $i++)
-                        <figure class="gallery-item"><img src="{{ asset('ftc-shared-image.webp') }}" alt="Dokumentasi FTC {{ $i }}"><button type="button" aria-label="Buka foto Dokumentasi {{ $i }}" data-lightbox-src="{{ asset('ftc-shared-image.webp') }}"></button></figure>
-                    @endfor
+                    @foreach($homeDocumentationPhotos as $index => $photo)
+                        @php($photoUrl = asset('documentation/'.$photo))
+                        <figure class="gallery-item"><img src="{{ $photoUrl }}" alt="Dokumentasi FTC {{ $index + 1 }}"><button type="button" aria-label="Buka foto Dokumentasi {{ $index + 1 }}" data-lightbox-src="{{ $photoUrl }}"></button></figure>
+                    @endforeach
                     <div class="gallery-sticker">Sampai jumpa<br>di FTC!</div>
                     <img class="ftc-gallery-rocket" src="{{ asset('karya-rocket.webp') }}" alt="">
                     <img class="ftc-gallery-code" src="{{ asset('karya-code-bubble.webp') }}" alt="">
@@ -192,16 +204,15 @@
                 <div class="ftc-karya-mobile-title" aria-hidden="true"><img src="{{ asset('konten-karya-brand.webp') }}" alt=""></div>
                 <div class="ftc-karya-content"><img src="{{ asset('konten-karya-brand.webp') }}" alt="Karya peserta FTC Clevio" class="ftc-karya-background"></div>
                 <img src="{{ asset('karya-karakter.webp') }}" alt="Dua kreator muda menggunakan laptop dan tablet" class="ftc-karya-character">
-                @foreach($featuredProjectIds as $index => $projectId)
-                    @php
-                        $i = $index + 1;
+                <?php foreach ($featuredProjectIds as $cardIndex => $projectId): ?>
+                    <?php
                         $project = $featuredProjects[$projectId];
                         $thumbnailSource = asset($project['thumbnail'] ?? 'ftc-shared-image.webp');
-                    @endphp
-                    <a class="ftc-karya-card ftc-karya-card-{{ $i }}" href="{{ url('/projects/'.$projectId) }}" aria-label="Buka {{ $project['title'] }} — {{ $project['participants_display'] }} — {{ $project['school_display'] }}">
-                        <span class="ftc-karya-card-shell"><span class="ftc-karya-card-surface"><span class="ftc-karya-card-media"><img src="{{ $thumbnailSource }}" alt="Thumbnail {{ $project['title'] }}"><span class="ftc-karya-card-category">{{ $project['level'] ?: 'Level belum dicantumkan' }}</span></span><span class="ftc-karya-card-data"><strong class="ftc-karya-card-title">{{ $project['title'] }}</strong><span class="ftc-karya-card-school">{{ $project['school_display'] }}</span><span class="ftc-karya-card-participants">Peserta: {{ $project['participants_display'] }}</span></span></span>@if($i === 1)<img class="ftc-karya-card-cubes" src="{{ asset('karya-cubes.webp') }}" alt="">@endif @if($i === 4)<img class="ftc-karya-card-laptop" src="{{ asset('karya-laptop-repaired.webp') }}" alt="">@endif</span>
+                    ?>
+                    <a class="ftc-karya-card ftc-karya-card-{{ $cardIndex + 1 }}" href="{{ url('/projects/'.$projectId) }}" aria-label="Buka {{ $project['title'] }} — {{ $project['participants_display'] }} — {{ $project['school_display'] }}">
+                        <span class="ftc-karya-card-shell"><span class="ftc-karya-card-surface"><span class="ftc-karya-card-media"><img src="{{ $thumbnailSource }}" alt="Thumbnail {{ $project['title'] }}"><span class="ftc-karya-card-category">{{ $project['level'] ?: 'Level belum dicantumkan' }}</span></span><span class="ftc-karya-card-data"><strong class="ftc-karya-card-title">{{ $project['title'] }}</strong><span class="ftc-karya-card-school">{{ $project['school_display'] }}</span><span class="ftc-karya-card-participants">Peserta: {{ $project['participants_display'] }}</span></span></span><?php if ($cardIndex === 0): ?><img class="ftc-karya-card-cubes" src="{{ asset('karya-cubes.webp') }}" alt=""><?php endif; ?> <?php if ($cardIndex === 3): ?><img class="ftc-karya-card-laptop" src="{{ asset('karya-laptop-repaired.webp') }}" alt=""><?php endif; ?></span>
                     </a>
-                @endforeach
+                <?php endforeach; ?>
                 <img src="{{ asset('karya-rocket.webp') }}" alt="" class="ftc-karya-rocket">
                 <img src="{{ asset('karya-code-bubble.webp') }}" alt="" class="ftc-karya-code">
                 <img src="{{ asset('karya-code-bubble.webp') }}" alt="" class="ftc-karya-code-left">
