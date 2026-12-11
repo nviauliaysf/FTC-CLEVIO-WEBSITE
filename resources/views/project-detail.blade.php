@@ -30,7 +30,7 @@
             <div class="ftc-detail-kicker">LEVEL: {{ $project['level'] ?: 'Level belum dicantumkan' }}</div>
             <h1>{{ $title }}</h1>
             <div class="ftc-detail-heading-row">
-                <div>
+                <div class="ftc-detail-project-info">
                     <div class="ftc-detail-school"><strong>Sekolah:</strong> {{ $project['school_display'] }}</div>
                     <div class="ftc-detail-school"><strong>Peserta:</strong> {{ $project['participants_display'] }}</div>
                 </div>
@@ -47,6 +47,12 @@
             </div>
 
             <div id="detail-media-panel" class="ftc-detail-media-panel" role="region" aria-label="Media project" data-detail-panel>
+                <div class="ftc-detail-mobile-info">
+                    <div class="ftc-detail-kicker">LEVEL: {{ $project['level'] ?: 'Level belum dicantumkan' }}</div>
+                    <h1>{{ $title }}</h1>
+                    <div class="ftc-detail-school"><strong>Sekolah:</strong> {{ $project['school_display'] }}</div>
+                    <div class="ftc-detail-school"><strong>Peserta:</strong> {{ $project['participants_display'] }}</div>
+                </div>
                 <div class="ftc-playable-demo" data-game-panel @if ($hasVideo && !$hasGameplay) hidden @endif>
                     <div class="ftc-game-status-row">
                         <span>{{ $title }}</span>
