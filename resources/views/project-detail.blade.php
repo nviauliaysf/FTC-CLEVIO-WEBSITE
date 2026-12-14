@@ -8,6 +8,17 @@
     if (is_string($backSchool) && preg_match('/^(?:all|[0-7])$/', $backSchool)) {
         $backUrl .= '?school='.rawurlencode($backSchool);
     }
+    $relatedProjects = [];
+    if ($valid) {
+        $allProjects = \App\Support\ProjectCatalog::all();
+        $projectIndex = array_search($project['id'], array_column($allProjects, 'id'), true);
+        if ($projectIndex !== false && count($allProjects) > 1) {
+            $totalProjects = count($allProjects);
+            for ($offset = 1; $offset <= 2; $offset++) {
+                $relatedProjects[] = $allProjects[($projectIndex + $offset) % $totalProjects];
+            }
+        }
+    }
 @endphp
 
 @extends('layouts.app', ['title' => $title ? $title.' — Festival Technopreneur Clevio 2026' : 'Karya tidak ditemukan'])
@@ -35,12 +46,12 @@
                     <div class="ftc-detail-school"><strong>Peserta:</strong> {{ $project['participants_display'] }}</div>
                 </div>
                 @if ($hasGameplay)
-                    <div class="ftc-detail-tabs" role="tablist" aria-label="Pilih konten karya">
+                    <div class="ftc-detail-tabs ftc-detail-tabs-desktop" role="tablist" aria-label="Pilih konten karya">
                         @if ($hasGameplay)
-                            <button type="button" id="detail-tab-game" role="tab" aria-controls="detail-media-panel" aria-selected="true" tabindex="0" data-detail-tab="game" class="ftc-detail-tab">Gameplay</button>
+                            <button type="button" id="detail-tab-game-desktop" role="tab" aria-controls="detail-media-panel" aria-selected="true" tabindex="0" data-detail-tab="game" class="ftc-detail-tab">Gameplay</button>
                         @endif
                         @if ($hasVideo && $hasGameplay)
-                            <button type="button" id="detail-tab-video" role="tab" aria-controls="detail-media-panel" aria-selected="{{ $hasGameplay ? 'false' : 'true' }}" tabindex="{{ $hasGameplay ? '-1' : '0' }}" data-detail-tab="video" class="ftc-detail-tab">Video</button>
+                            <button type="button" id="detail-tab-video-desktop" role="tab" aria-controls="detail-media-panel" aria-selected="{{ $hasGameplay ? 'false' : 'true' }}" tabindex="{{ $hasGameplay ? '-1' : '0' }}" data-detail-tab="video" class="ftc-detail-tab">Video</button>
                         @endif
                     </div>
                 @endif
@@ -53,6 +64,14 @@
                     <div class="ftc-detail-school"><strong>Sekolah:</strong> {{ $project['school_display'] }}</div>
                     <div class="ftc-detail-school"><strong>Peserta:</strong> {{ $project['participants_display'] }}</div>
                 </div>
+                @if ($hasGameplay)
+                    <div class="ftc-detail-tabs ftc-detail-tabs-mobile" role="tablist" aria-label="Pilih konten karya">
+                        <button type="button" id="detail-tab-game-mobile" role="tab" aria-controls="detail-media-panel" aria-selected="true" tabindex="0" data-detail-tab="game" class="ftc-detail-tab">Gameplay</button>
+                        @if ($hasVideo)
+                            <button type="button" id="detail-tab-video-mobile" role="tab" aria-controls="detail-media-panel" aria-selected="false" tabindex="-1" data-detail-tab="video" class="ftc-detail-tab">Video</button>
+                        @endif
+                    </div>
+                @endif
                 <div class="ftc-playable-demo" data-game-panel @if ($hasVideo && !$hasGameplay) hidden @endif>
                     <div class="ftc-game-status-row">
                         <span>{{ $title }}</span>
@@ -105,6 +124,32 @@
                     </div>
                 @endif
             </div>
+
+            @if (count($relatedProjects))
+                <section class="ftc-related-projects" aria-labelledby="related-projects-title">
+                    <h2 id="related-projects-title">Lihat Karya Lainnya</h2>
+                    <div class="ftc-related-grid">
+                        @foreach ($relatedProjects as $relatedProject)
+                            @php
+                                $relatedUrl = url('/projects/'.$relatedProject['id']);
+                                if (is_string($backSchool) && preg_match('/^(?:all|[0-7])$/', $backSchool)) {
+                                    $relatedUrl .= '?school='.rawurlencode($backSchool);
+                                }
+                            @endphp
+                            <a class="ftc-related-card" href="{{ $relatedUrl }}" aria-label="Buka {{ $relatedProject['title'] }}">
+                                <span class="ftc-related-thumbnail">
+                                    <img src="{{ asset($relatedProject['thumbnail'] ?? 'ftc-shared-image.webp') }}" alt="Thumbnail {{ $relatedProject['title'] }}">
+                                </span>
+                                <span class="ftc-related-content">
+                                    <span class="ftc-related-level">{{ $relatedProject['level'] ?: 'Level belum dicantumkan' }}</span>
+                                    <strong>{{ $relatedProject['title'] }}</strong>
+                                    <span>{{ $relatedProject['school_display'] }}</span>
+                                </span>
+                            </a>
+                        @endforeach
+                    </div>
+                </section>
+            @endif
 
             <img class="ftc-detail-mobile-ornament" src="{{ asset('karya-code-bubble.webp') }}" alt="" aria-hidden="true">
         </main>

@@ -8,7 +8,7 @@ const page = document.querySelector('[data-project-detail]');
 
 if (page) {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const tabs = Array.from(page.querySelectorAll('[data-detail-tab]'));
+    const tabs = Array.from(page.querySelectorAll('[data-detail-tab]')).filter((tab) => tab.offsetParent !== null);
     const gamePanel = page.querySelector('[data-game-panel]');
     const videoPanel = page.querySelector('[data-video-panel]');
     const mediaPanel = page.querySelector('[data-detail-panel]');
